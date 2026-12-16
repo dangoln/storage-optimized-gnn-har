@@ -1,0 +1,14 @@
+{
+  "experiment_name": "dann_sage_p12_full",
+  "target_dataset": "RealWorld-Waist",
+  "accuracy": 0.6967592592592593,
+  "f1_macro": 0.6934279687753064,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 326.79142355918884,
+  "gsp": 793680,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.40913963317871094,
+  "srr": 0.0
+}

@@ -1,0 +1,74 @@
+{
+  "experiment_name": "gcn_baseline",
+  "target_dataset": "KuHar",
+  "accuracy": 0.5,
+  "f1_macro": 0.3632686947755441,
+  "per_class_accuracy": [
+    0.875,
+    0.125,
+    1.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "confusion_matrix": [
+    [
+      21,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      21,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      24,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      19,
+      0,
+      1,
+      4
+    ],
+    [
+      0,
+      0,
+      3,
+      0,
+      0,
+      21
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      24
+    ]
+  ],
+  "training_time_seconds": 1316.5254735946655,
+  "gsp": 14795528,
+  "total_nodes": 2123760,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.08990955352783203,
+  "data_size_mb": 566.02490234375,
+  "total_deployment_mb": 566.1148118972778,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

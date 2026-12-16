@@ -1,0 +1,74 @@
+{
+  "experiment_name": "graphsage_baseline_freq",
+  "target_dataset": "RealWorld-Waist",
+  "accuracy": 0.6284722222222222,
+  "f1_macro": 0.596106557820914,
+  "per_class_accuracy": [
+    0.125,
+    0.8402777777777778,
+    0.875,
+    0.8240740740740741,
+    0.8009259259259259,
+    0.3055555555555556
+  ],
+  "confusion_matrix": [
+    [
+      54,
+      373,
+      0,
+      3,
+      1,
+      1
+    ],
+    [
+      68,
+      363,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      4,
+      9,
+      378,
+      11,
+      30,
+      0
+    ],
+    [
+      8,
+      7,
+      39,
+      356,
+      22,
+      0
+    ],
+    [
+      4,
+      6,
+      53,
+      23,
+      346,
+      0
+    ],
+    [
+      6,
+      79,
+      128,
+      1,
+      86,
+      132
+    ]
+  ],
+  "training_time_seconds": 1541.882973909378,
+  "gsp": 11058608,
+  "total_nodes": 1587360,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.33907032012939453,
+  "data_size_mb": 604.722412109375,
+  "total_deployment_mb": 605.0614824295044,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

@@ -1,0 +1,60 @@
+{
+  "experiment_name": "gcn_baseline_freq",
+  "target_dataset": "UCI",
+  "accuracy": 0.6115942028985507,
+  "f1_macro": 0.5652547931077659,
+  "per_class_accuracy": [
+    0.8043478260869565,
+    0.2826086956521739,
+    0.13043478260869565,
+    0.8405797101449275,
+    1.0
+  ],
+  "confusion_matrix": [
+    [
+      111,
+      27,
+      0,
+      0,
+      0
+    ],
+    [
+      99,
+      39,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      18,
+      1,
+      119
+    ],
+    [
+      0,
+      0,
+      13,
+      116,
+      9
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      138
+    ]
+  ],
+  "training_time_seconds": 1501.1094341278076,
+  "gsp": 14365824,
+  "total_nodes": 2062080,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.10455799102783203,
+  "data_size_mb": 785.572265625,
+  "total_deployment_mb": 785.6768236160278,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

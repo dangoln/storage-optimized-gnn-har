@@ -1,0 +1,14 @@
+{
+  "experiment_name": "dann_sage_hybrid_bigru",
+  "target_dataset": "WISDM",
+  "accuracy": 0.7154377880184332,
+  "f1_macro": 0.4992473346331123,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 190.5121946334839,
+  "gsp": 841200,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.3643074035644531,
+  "srr": 0.0
+}

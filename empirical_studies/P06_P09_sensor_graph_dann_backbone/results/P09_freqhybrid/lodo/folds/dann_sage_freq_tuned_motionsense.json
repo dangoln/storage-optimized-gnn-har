@@ -1,0 +1,14 @@
+{
+  "experiment_name": "dann_sage_freq_tuned",
+  "target_dataset": "MotionSense",
+  "accuracy": 0.8267419962335216,
+  "f1_macro": 0.8195238745425688,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 451.9686357975006,
+  "gsp": 996900,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.2184314727783203,
+  "srr": 0.0
+}

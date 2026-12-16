@@ -1,0 +1,706 @@
+{
+  "experiment_name": "GAT_baseline",
+  "gnn_variant": "GAT",
+  "so_technique": "none",
+  "alignment_method": "coral_mmd",
+  "accuracy_mean": 0.6280538349043713,
+  "accuracy_std": 0.05798978846161767,
+  "f1_macro_mean": 0.5869876683557128,
+  "f1_macro_std": 0.10047689820390211,
+  "accuracy_per_target": {
+    "KuHar": 0.5452235772357723,
+    "MotionSense": 0.7311507936507936,
+    "Realworld-thigh": 0.649039098740888,
+    "Realworld-waist": 0.6431858167546353,
+    "UCI": 0.6144927536231884,
+    "WISDM": 0.5852309694209499
+  },
+  "f1_per_target": {
+    "KuHar": 0.47060905624871047,
+    "MotionSense": 0.7203085049493315,
+    "Realworld-thigh": 0.6398360896666326,
+    "Realworld-waist": 0.648618871989505,
+    "UCI": 0.60502638083242,
+    "WISDM": 0.4375271064476777
+  },
+  "per_target_details": {
+    "KuHar": {
+      "target": "KuHar",
+      "accuracy": 0.5452235772357723,
+      "f1_macro": 0.47060905624871047,
+      "num_test_samples": 1968,
+      "training_time_seconds": 4124.102100849152,
+      "epochs_trained": 49,
+      "best_val_acc": 0.7116067903671536,
+      "model_size_mb": 0.181488037109375,
+      "total_params": 47576,
+      "param_breakdown": {
+        "feature_extractor": 5824,
+        "cnn_encoder": 15808,
+        "sensor_graph": 18,
+        "gnn": 21376,
+        "classifier": 4550,
+        "total": 47576
+      },
+      "learned_edge_weights": [
+        {
+          "src": "accel_x",
+          "dst": "accel_y",
+          "weight": 0.6964539289474487
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_x",
+          "weight": 0.8100042939186096
+        },
+        {
+          "src": "accel_x",
+          "dst": "accel_z",
+          "weight": 0.3054143190383911
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_x",
+          "weight": 0.37283656001091003
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_z",
+          "weight": 0.5960162281990051
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_y",
+          "weight": 0.6730067729949951
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_y",
+          "weight": 0.20917755365371704
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_x",
+          "weight": 0.11099929362535477
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_z",
+          "weight": 0.5047585964202881
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_x",
+          "weight": 0.8150796294212341
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_z",
+          "weight": 0.46258315443992615
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_y",
+          "weight": 0.7465609908103943
+        },
+        {
+          "src": "accel_x",
+          "dst": "gyro_x",
+          "weight": 0.5290374755859375
+        },
+        {
+          "src": "gyro_x",
+          "dst": "accel_x",
+          "weight": 0.3897608816623688
+        },
+        {
+          "src": "accel_y",
+          "dst": "gyro_y",
+          "weight": 0.6948531270027161
+        },
+        {
+          "src": "gyro_y",
+          "dst": "accel_y",
+          "weight": 0.42165514826774597
+        },
+        {
+          "src": "accel_z",
+          "dst": "gyro_z",
+          "weight": 0.7858413457870483
+        },
+        {
+          "src": "gyro_z",
+          "dst": "accel_z",
+          "weight": 0.7561293840408325
+        }
+      ],
+      "gnn_variant": "GAT",
+      "so_technique": "none"
+    },
+    "MotionSense": {
+      "target": "MotionSense",
+      "accuracy": 0.7311507936507936,
+      "f1_macro": 0.7203085049493315,
+      "num_test_samples": 5040,
+      "training_time_seconds": 2097.427669286728,
+      "epochs_trained": 28,
+      "best_val_acc": 0.6339567135952932,
+      "model_size_mb": 0.181488037109375,
+      "total_params": 47576,
+      "param_breakdown": {
+        "feature_extractor": 5824,
+        "cnn_encoder": 15808,
+        "sensor_graph": 18,
+        "gnn": 21376,
+        "classifier": 4550,
+        "total": 47576
+      },
+      "learned_edge_weights": [
+        {
+          "src": "accel_x",
+          "dst": "accel_y",
+          "weight": 0.8231711387634277
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_x",
+          "weight": 0.8752505779266357
+        },
+        {
+          "src": "accel_x",
+          "dst": "accel_z",
+          "weight": 0.5406903028488159
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_x",
+          "weight": 0.7276384830474854
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_z",
+          "weight": 0.6975847482681274
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_y",
+          "weight": 0.7848691344261169
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_y",
+          "weight": 0.39714211225509644
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_x",
+          "weight": 0.3224514424800873
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_z",
+          "weight": 0.6019063591957092
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_x",
+          "weight": 0.893394947052002
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_z",
+          "weight": 0.6792043447494507
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_y",
+          "weight": 0.8749232888221741
+        },
+        {
+          "src": "accel_x",
+          "dst": "gyro_x",
+          "weight": 0.6908174157142639
+        },
+        {
+          "src": "gyro_x",
+          "dst": "accel_x",
+          "weight": 0.507408618927002
+        },
+        {
+          "src": "accel_y",
+          "dst": "gyro_y",
+          "weight": 0.7715358138084412
+        },
+        {
+          "src": "gyro_y",
+          "dst": "accel_y",
+          "weight": 0.5208534598350525
+        },
+        {
+          "src": "accel_z",
+          "dst": "gyro_z",
+          "weight": 0.8707820773124695
+        },
+        {
+          "src": "gyro_z",
+          "dst": "accel_z",
+          "weight": 0.8667140603065491
+        }
+      ],
+      "gnn_variant": "GAT",
+      "so_technique": "none"
+    },
+    "Realworld-thigh": {
+      "target": "Realworld-thigh",
+      "accuracy": 0.649039098740888,
+      "f1_macro": 0.6398360896666326,
+      "num_test_samples": 15090,
+      "training_time_seconds": 2641.3970913887024,
+      "epochs_trained": 43,
+      "best_val_acc": 0.6806073521576984,
+      "model_size_mb": 0.181488037109375,
+      "total_params": 47576,
+      "param_breakdown": {
+        "feature_extractor": 5824,
+        "cnn_encoder": 15808,
+        "sensor_graph": 18,
+        "gnn": 21376,
+        "classifier": 4550,
+        "total": 47576
+      },
+      "learned_edge_weights": [
+        {
+          "src": "accel_x",
+          "dst": "accel_y",
+          "weight": 0.7065948843955994
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_x",
+          "weight": 0.7299264669418335
+        },
+        {
+          "src": "accel_x",
+          "dst": "accel_z",
+          "weight": 0.621188223361969
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_x",
+          "weight": 0.7303822636604309
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_z",
+          "weight": 0.5890072584152222
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_y",
+          "weight": 0.7344655394554138
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_y",
+          "weight": 0.49128657579421997
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_x",
+          "weight": 0.42472735047340393
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_z",
+          "weight": 0.6244402527809143
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_x",
+          "weight": 0.8023547530174255
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_z",
+          "weight": 0.5618572235107422
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_y",
+          "weight": 0.7812709212303162
+        },
+        {
+          "src": "accel_x",
+          "dst": "gyro_x",
+          "weight": 0.6484856009483337
+        },
+        {
+          "src": "gyro_x",
+          "dst": "accel_x",
+          "weight": 0.5524156093597412
+        },
+        {
+          "src": "accel_y",
+          "dst": "gyro_y",
+          "weight": 0.6654448509216309
+        },
+        {
+          "src": "gyro_y",
+          "dst": "accel_y",
+          "weight": 0.4927515983581543
+        },
+        {
+          "src": "accel_z",
+          "dst": "gyro_z",
+          "weight": 0.7824843525886536
+        },
+        {
+          "src": "gyro_z",
+          "dst": "accel_z",
+          "weight": 0.7647426724433899
+        }
+      ],
+      "gnn_variant": "GAT",
+      "so_technique": "none"
+    },
+    "Realworld-waist": {
+      "target": "Realworld-waist",
+      "accuracy": 0.6431858167546353,
+      "f1_macro": 0.648618871989505,
+      "num_test_samples": 14778,
+      "training_time_seconds": 4532.996253728867,
+      "epochs_trained": 73,
+      "best_val_acc": 0.760898282694848,
+      "model_size_mb": 0.181488037109375,
+      "total_params": 47576,
+      "param_breakdown": {
+        "feature_extractor": 5824,
+        "cnn_encoder": 15808,
+        "sensor_graph": 18,
+        "gnn": 21376,
+        "classifier": 4550,
+        "total": 47576
+      },
+      "learned_edge_weights": [
+        {
+          "src": "accel_x",
+          "dst": "accel_y",
+          "weight": 0.7612718343734741
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_x",
+          "weight": 0.8693115711212158
+        },
+        {
+          "src": "accel_x",
+          "dst": "accel_z",
+          "weight": 0.2844533324241638
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_x",
+          "weight": 0.2417791783809662
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_z",
+          "weight": 0.7800179123878479
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_y",
+          "weight": 0.5787230730056763
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_y",
+          "weight": 0.137803852558136
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_x",
+          "weight": 0.21963630616664886
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_z",
+          "weight": 0.49750104546546936
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_x",
+          "weight": 0.7904307842254639
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_z",
+          "weight": 0.5296515226364136
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_y",
+          "weight": 0.6286855340003967
+        },
+        {
+          "src": "accel_x",
+          "dst": "gyro_x",
+          "weight": 0.5743527412414551
+        },
+        {
+          "src": "gyro_x",
+          "dst": "accel_x",
+          "weight": 0.16947706043720245
+        },
+        {
+          "src": "accel_y",
+          "dst": "gyro_y",
+          "weight": 0.8131383657455444
+        },
+        {
+          "src": "gyro_y",
+          "dst": "accel_y",
+          "weight": 0.4548857808113098
+        },
+        {
+          "src": "accel_z",
+          "dst": "gyro_z",
+          "weight": 0.7833923697471619
+        },
+        {
+          "src": "gyro_z",
+          "dst": "accel_z",
+          "weight": 0.6091066598892212
+        }
+      ],
+      "gnn_variant": "GAT",
+      "so_technique": "none"
+    },
+    "UCI": {
+      "target": "UCI",
+      "accuracy": 0.6144927536231884,
+      "f1_macro": 0.60502638083242,
+      "num_test_samples": 3450,
+      "training_time_seconds": 3913.7859880924225,
+      "epochs_trained": 50,
+      "best_val_acc": 0.7155347702318016,
+      "model_size_mb": 0.181488037109375,
+      "total_params": 47576,
+      "param_breakdown": {
+        "feature_extractor": 5824,
+        "cnn_encoder": 15808,
+        "sensor_graph": 18,
+        "gnn": 21376,
+        "classifier": 4550,
+        "total": 47576
+      },
+      "learned_edge_weights": [
+        {
+          "src": "accel_x",
+          "dst": "accel_y",
+          "weight": 0.6665709018707275
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_x",
+          "weight": 0.8266425132751465
+        },
+        {
+          "src": "accel_x",
+          "dst": "accel_z",
+          "weight": 0.29892903566360474
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_x",
+          "weight": 0.4656928777694702
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_z",
+          "weight": 0.6437646150588989
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_y",
+          "weight": 0.782318115234375
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_y",
+          "weight": 0.22300489246845245
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_x",
+          "weight": 0.08185888081789017
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_z",
+          "weight": 0.34969061613082886
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_x",
+          "weight": 0.8342470526695251
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_z",
+          "weight": 0.3362279236316681
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_y",
+          "weight": 0.7185189723968506
+        },
+        {
+          "src": "accel_x",
+          "dst": "gyro_x",
+          "weight": 0.49451178312301636
+        },
+        {
+          "src": "gyro_x",
+          "dst": "accel_x",
+          "weight": 0.20940765738487244
+        },
+        {
+          "src": "accel_y",
+          "dst": "gyro_y",
+          "weight": 0.7541266083717346
+        },
+        {
+          "src": "gyro_y",
+          "dst": "accel_y",
+          "weight": 0.22385857999324799
+        },
+        {
+          "src": "accel_z",
+          "dst": "gyro_z",
+          "weight": 0.8435869216918945
+        },
+        {
+          "src": "gyro_z",
+          "dst": "accel_z",
+          "weight": 0.7573133111000061
+        }
+      ],
+      "gnn_variant": "GAT",
+      "so_technique": "none"
+    },
+    "WISDM": {
+      "target": "WISDM",
+      "accuracy": 0.5852309694209499,
+      "f1_macro": 0.4375271064476777,
+      "num_test_samples": 12296,
+      "training_time_seconds": 2344.7797632217407,
+      "epochs_trained": 36,
+      "best_val_acc": 0.6687329531366228,
+      "model_size_mb": 0.181488037109375,
+      "total_params": 47576,
+      "param_breakdown": {
+        "feature_extractor": 5824,
+        "cnn_encoder": 15808,
+        "sensor_graph": 18,
+        "gnn": 21376,
+        "classifier": 4550,
+        "total": 47576
+      },
+      "learned_edge_weights": [
+        {
+          "src": "accel_x",
+          "dst": "accel_y",
+          "weight": 0.8192064166069031
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_x",
+          "weight": 0.8697841763496399
+        },
+        {
+          "src": "accel_x",
+          "dst": "accel_z",
+          "weight": 0.4311862587928772
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_x",
+          "weight": 0.6200365424156189
+        },
+        {
+          "src": "accel_y",
+          "dst": "accel_z",
+          "weight": 0.6787405610084534
+        },
+        {
+          "src": "accel_z",
+          "dst": "accel_y",
+          "weight": 0.752906858921051
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_y",
+          "weight": 0.3051328659057617
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_x",
+          "weight": 0.18404889106750488
+        },
+        {
+          "src": "gyro_x",
+          "dst": "gyro_z",
+          "weight": 0.6027871370315552
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_x",
+          "weight": 0.8877403140068054
+        },
+        {
+          "src": "gyro_y",
+          "dst": "gyro_z",
+          "weight": 0.552811324596405
+        },
+        {
+          "src": "gyro_z",
+          "dst": "gyro_y",
+          "weight": 0.8407170176506042
+        },
+        {
+          "src": "accel_x",
+          "dst": "gyro_x",
+          "weight": 0.6127029657363892
+        },
+        {
+          "src": "gyro_x",
+          "dst": "accel_x",
+          "weight": 0.40522879362106323
+        },
+        {
+          "src": "accel_y",
+          "dst": "gyro_y",
+          "weight": 0.7535287737846375
+        },
+        {
+          "src": "gyro_y",
+          "dst": "accel_y",
+          "weight": 0.43839511275291443
+        },
+        {
+          "src": "accel_z",
+          "dst": "gyro_z",
+          "weight": 0.8611572980880737
+        },
+        {
+          "src": "gyro_z",
+          "dst": "accel_z",
+          "weight": 0.8423173427581787
+        }
+      ],
+      "gnn_variant": "GAT",
+      "so_technique": "none"
+    }
+  }
+}

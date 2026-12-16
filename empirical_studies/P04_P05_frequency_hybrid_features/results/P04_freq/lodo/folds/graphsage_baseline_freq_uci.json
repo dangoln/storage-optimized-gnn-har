@@ -1,0 +1,60 @@
+{
+  "experiment_name": "graphsage_baseline_freq",
+  "target_dataset": "UCI",
+  "accuracy": 0.6768115942028986,
+  "f1_macro": 0.6589949079845945,
+  "per_class_accuracy": [
+    0.717391304347826,
+    0.4057971014492754,
+    0.3695652173913043,
+    0.9420289855072463,
+    0.9492753623188406
+  ],
+  "confusion_matrix": [
+    [
+      99,
+      39,
+      0,
+      0,
+      0
+    ],
+    [
+      82,
+      56,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      51,
+      9,
+      78
+    ],
+    [
+      0,
+      0,
+      0,
+      130,
+      8
+    ],
+    [
+      0,
+      0,
+      1,
+      6,
+      131
+    ]
+  ],
+  "training_time_seconds": 1400.4150247573853,
+  "gsp": 14365824,
+  "total_nodes": 2062080,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.33907032012939453,
+  "data_size_mb": 785.572265625,
+  "total_deployment_mb": 785.9113359451294,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

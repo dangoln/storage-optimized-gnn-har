@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# The benchmark is not redistributed — fetch it with scripts/get_daghar.py
+data/
+
+# Model checkpoints (*.pt) and the recorded per-fold predictions (*.npz) ARE
+# tracked: they are what the reported numbers are recomputed from, and what the
+# re-evaluation commands load. To publish a smaller repository instead, add
+# *.pt here and distribute the checkpoints as a release asset.
+
+# Archives and scratch output
+*.zip
+*.tar.gz
+results/smoke/
+_smoke_test/
+_to_delete/
+
+# Pre-commit check, not part of the published repository
+notebooks/_local_test.ipynb

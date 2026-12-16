@@ -1,0 +1,100 @@
+{
+  "experiment_name": "GAT-BASELINE",
+  "model_type": "gat",
+  "graph_type": "baseline",
+  "config": {
+    "data_path": "data/UCIHAR",
+    "batch_size": 16,
+    "val_split": 0.2,
+    "knn_neighbors": 5,
+    "graph_type": "baseline",
+    "feature_window_size": 5,
+    "red_drop_ratio": 0.3,
+    "nc_ratio": 0.5,
+    "gs_ratio": 0.7,
+    "aw_variance_threshold": 0.1,
+    "epochs": 50,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "log_interval": 5,
+    "patience": 15,
+    "hidden_channels": 128,
+    "gat_learning_rate": 0.001,
+    "gat_eta_min": 1e-05,
+    "device": "mps",
+    "seed": 42
+  },
+  "final_results": {
+    "test_accuracy": 0.9151679674244995,
+    "test_f1_macro": 0.9161388191762273,
+    "gsp": 5257614,
+    "total_nodes": 752768,
+    "model_size_mb": 0.4971933364868164,
+    "data_size_mb": 261.17935943603516,
+    "total_deployment_mb": 261.676552772522,
+    "inference_memory_mb": 1.9033432006835938,
+    "srr": 0.0,
+    "tsc": 0.0,
+    "edge_reduction_pct": 0.0,
+    "data_reduction_pct": 0.0
+  },
+  "per_class_accuracy": [
+    0.9818548387096774,
+    0.9384288747346072,
+    0.9761904761904762,
+    0.780040733197556,
+    0.8740601503759399,
+    0.9497206703910615
+  ],
+  "confusion_matrix": [
+    [
+      487,
+      2,
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      13,
+      442,
+      16,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      1,
+      410,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      383,
+      102,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      67,
+      465,
+      0
+    ],
+    [
+      0,
+      27,
+      0,
+      0,
+      0,
+      510
+    ]
+  ],
+  "training_time_seconds": 1060.0620250701904
+}

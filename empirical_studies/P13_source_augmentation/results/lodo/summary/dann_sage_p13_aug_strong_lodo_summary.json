@@ -1,0 +1,35 @@
+{
+  "experiment_name": "dann_sage_p13_aug_strong",
+  "n_targets": 6,
+  "targets": [
+    "KuHar",
+    "MotionSense",
+    "RealWorld-Thigh",
+    "RealWorld-Waist",
+    "UCI",
+    "WISDM"
+  ],
+  "accuracy_mean": 0.7052904482095812,
+  "accuracy_std": 0.058385119824867444,
+  "accuracy_per_target": {
+    "KuHar": 0.625,
+    "MotionSense": 0.7523540489642184,
+    "RealWorld-Thigh": 0.6639061421670117,
+    "RealWorld-Waist": 0.7129629629629629,
+    "UCI": 0.7855072463768116,
+    "WISDM": 0.6920122887864824
+  },
+  "f1_macro_mean": 0.6537679281419306,
+  "f1_macro_std": 0.11173901977805041,
+  "f1_per_target": {
+    "KuHar": 0.5690399354853941,
+    "MotionSense": 0.7496713015830946,
+    "RealWorld-Thigh": 0.6453694684996935,
+    "RealWorld-Waist": 0.6979109739151549,
+    "UCI": 0.776820518659219,
+    "WISDM": 0.4837953707090275
+  },
+  "total_time_seconds": 6854.867840766907,
+  "srr": 0.0,
+  "gsp": 4247520
+}

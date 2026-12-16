@@ -1,0 +1,14 @@
+{
+  "experiment_name": "dann_sage_freq_tuned",
+  "target_dataset": "UCI",
+  "accuracy": 0.6797101449275362,
+  "f1_macro": 0.6712015385345518,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 203.51790571212769,
+  "gsp": 1031040,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.2184314727783203,
+  "srr": 0.0
+}

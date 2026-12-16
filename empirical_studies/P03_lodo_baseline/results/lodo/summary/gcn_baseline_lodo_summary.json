@@ -1,0 +1,35 @@
+{
+  "experiment_name": "gcn_baseline",
+  "n_targets": 6,
+  "targets": [
+    "KuHar",
+    "MotionSense",
+    "RealWorld-Thigh",
+    "RealWorld-Waist",
+    "UCI",
+    "WISDM"
+  ],
+  "accuracy_mean": 0.6159546629773028,
+  "accuracy_std": 0.093124422679837,
+  "accuracy_per_target": {
+    "KuHar": 0.5,
+    "MotionSense": 0.684557438794727,
+    "RealWorld-Thigh": 0.6432022084195997,
+    "RealWorld-Waist": 0.5570987654320988,
+    "UCI": 0.5608695652173913,
+    "WISDM": 0.75
+  },
+  "f1_macro_mean": 0.5384655295248252,
+  "f1_macro_std": 0.10663903340317572,
+  "f1_per_target": {
+    "KuHar": 0.3632686947755441,
+    "MotionSense": 0.6693702949520951,
+    "RealWorld-Thigh": 0.6252293053164452,
+    "RealWorld-Waist": 0.5479320099700322,
+    "UCI": 0.5068806531101835,
+    "WISDM": 0.5181122190246513
+  },
+  "total_time_seconds": 7497.014371395111,
+  "srr": 0.0,
+  "gsp": 14795528
+}

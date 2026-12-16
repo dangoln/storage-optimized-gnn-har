@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_cnn_only",
+  "target_dataset": "MotionSense",
+  "accuracy": 0.7598870056497176,
+  "f1_macro": 0.7525688346074803,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 152.4837784767151,
+  "gsp": 996900,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.24368762969970703,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

@@ -1,0 +1,161 @@
+{
+  "n_targets": 6,
+  "method": "paired t-test on per-target accuracies",
+  "comparisons": [
+    {
+      "comparison": "gat_baseline vs gcn_baseline",
+      "n": 6,
+      "mean_a": 0.6039227033033457,
+      "mean_b": 0.6159546629773028,
+      "mean_diff": -0.012031959673957046,
+      "t": -0.6417620617651889,
+      "p": 0.5492877260392208,
+      "cohen_d": -0.2619982646002024,
+      "effect_size": "small"
+    },
+    {
+      "comparison": "gcn_red vs gcn_baseline",
+      "n": 6,
+      "mean_a": 0.6160426165088371,
+      "mean_b": 0.6159546629773028,
+      "mean_diff": 8.795353153423502e-05,
+      "t": 0.002513380490085146,
+      "p": 0.998091810314626,
+      "cohen_d": 0.001026083288362487,
+      "effect_size": "negligible"
+    },
+    {
+      "comparison": "gcn_aw vs gcn_baseline",
+      "n": 6,
+      "mean_a": 0.5910159228492433,
+      "mean_b": 0.6159546629773028,
+      "mean_diff": -0.024938740128059484,
+      "t": -1.25799532226193,
+      "p": 0.26394372727591003,
+      "cohen_d": -0.5135744397249693,
+      "effect_size": "medium"
+    },
+    {
+      "comparison": "gcn_gs vs gcn_baseline",
+      "n": 6,
+      "mean_a": 0.5913871023240452,
+      "mean_b": 0.6159546629773028,
+      "mean_diff": -0.024567560653257603,
+      "t": -0.7951975712540782,
+      "p": 0.4625596303673419,
+      "cohen_d": -0.3246380490454933,
+      "effect_size": "small"
+    },
+    {
+      "comparison": "gcn_nc vs gcn_baseline",
+      "n": 6,
+      "mean_a": 0.6244573775377811,
+      "mean_b": 0.6159546629773028,
+      "mean_diff": 0.008502714560478242,
+      "t": 0.28081353696215144,
+      "p": 0.7901025329239972,
+      "cohen_d": 0.11464164640390911,
+      "effect_size": "negligible"
+    },
+    {
+      "comparison": "gat_red vs gat_baseline",
+      "n": 6,
+      "mean_a": 0.5782594910987647,
+      "mean_b": 0.6039227033033457,
+      "mean_diff": -0.025663212204581065,
+      "t": -1.1622731650780125,
+      "p": 0.2975810601836379,
+      "cohen_d": -0.4744960326951218,
+      "effect_size": "small"
+    },
+    {
+      "comparison": "gat_aw vs gat_baseline",
+      "n": 6,
+      "mean_a": 0.5835077585580668,
+      "mean_b": 0.6039227033033457,
+      "mean_diff": -0.020414944745278902,
+      "t": -1.1142610240581734,
+      "p": 0.315842225690981,
+      "cohen_d": -0.4548951582022627,
+      "effect_size": "small"
+    },
+    {
+      "comparison": "gat_gs vs gat_baseline",
+      "n": 6,
+      "mean_a": 0.5997983158238921,
+      "mean_b": 0.6039227033033457,
+      "mean_diff": -0.004124387479453669,
+      "t": -0.35105585316906485,
+      "p": 0.7398542869012443,
+      "cohen_d": -0.14331795191360364,
+      "effect_size": "negligible"
+    },
+    {
+      "comparison": "gat_nc vs gat_baseline",
+      "n": 6,
+      "mean_a": 0.5838180153969549,
+      "mean_b": 0.6039227033033457,
+      "mean_diff": -0.020104687906390823,
+      "t": -1.2981067245596944,
+      "p": 0.2509013770324918,
+      "cohen_d": -0.52994985114114,
+      "effect_size": "medium"
+    },
+    {
+      "comparison": "gcn_red vs gat_red",
+      "n": 6,
+      "mean_a": 0.6160426165088371,
+      "mean_b": 0.5782594910987647,
+      "mean_diff": 0.037783125410072345,
+      "t": 1.1035267364849906,
+      "p": 0.32005587342287406,
+      "cohen_d": 0.4505129036511632,
+      "effect_size": "small"
+    },
+    {
+      "comparison": "gcn_aw vs gat_aw",
+      "n": 6,
+      "mean_a": 0.5910159228492433,
+      "mean_b": 0.5835077585580668,
+      "mean_diff": 0.007508164291176465,
+      "t": 0.5396763771035178,
+      "p": 0.6125772935444095,
+      "cohen_d": 0.22032195835624224,
+      "effect_size": "small"
+    },
+    {
+      "comparison": "gcn_gs vs gat_gs",
+      "n": 6,
+      "mean_a": 0.5913871023240452,
+      "mean_b": 0.5997983158238921,
+      "mean_diff": -0.008411213499846887,
+      "t": -0.256636004637253,
+      "p": 0.8076851007848429,
+      "cohen_d": -0.10477121016463457,
+      "effect_size": "negligible"
+    },
+    {
+      "comparison": "gcn_nc vs gat_nc",
+      "n": 6,
+      "mean_a": 0.6244573775377811,
+      "mean_b": 0.5838180153969549,
+      "mean_diff": 0.04063936214082611,
+      "t": 1.5416161784288416,
+      "p": 0.1838038489714491,
+      "cohen_d": 0.6293621693950081,
+      "effect_size": "medium"
+    },
+    {
+      "comparison": "gcn_nc vs gat_baseline",
+      "n": 6,
+      "mean_a": 0.6244573775377811,
+      "mean_b": 0.6039227033033457,
+      "mean_diff": 0.02053467423443529,
+      "t": 0.9175401246584932,
+      "p": 0.40095285957909294,
+      "cohen_d": 0.37458418732382964,
+      "effect_size": "small"
+    }
+  ],
+  "note": "Effect size (Cohen's d) is the primary statistic; with n=6 targets, p-values have weak power."
+}

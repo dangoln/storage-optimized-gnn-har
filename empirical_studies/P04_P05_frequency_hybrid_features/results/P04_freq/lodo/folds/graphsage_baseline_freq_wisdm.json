@@ -1,0 +1,74 @@
+{
+  "experiment_name": "graphsage_baseline_freq",
+  "target_dataset": "WISDM",
+  "accuracy": 0.7380952380952381,
+  "f1_macro": 0.5171216989382633,
+  "per_class_accuracy": [
+    0.6482334869431644,
+    0.7373271889400922,
+    0.6543778801843319,
+    0.0,
+    0.0,
+    0.9124423963133641
+  ],
+  "confusion_matrix": [
+    [
+      422,
+      218,
+      1,
+      5,
+      4,
+      1
+    ],
+    [
+      163,
+      480,
+      0,
+      3,
+      4,
+      1
+    ],
+    [
+      1,
+      0,
+      426,
+      26,
+      198,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      48,
+      4,
+      4,
+      594
+    ]
+  ],
+  "training_time_seconds": 1304.4169232845306,
+  "gsp": 11720720,
+  "total_nodes": 1682400,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.33907032012939453,
+  "data_size_mb": 640.928955078125,
+  "total_deployment_mb": 641.2680253982544,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

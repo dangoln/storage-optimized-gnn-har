@@ -1,0 +1,35 @@
+{
+  "experiment_name": "gat_baseline_freq",
+  "n_targets": 6,
+  "targets": [
+    "KuHar",
+    "MotionSense",
+    "RealWorld-Thigh",
+    "RealWorld-Waist",
+    "UCI",
+    "WISDM"
+  ],
+  "accuracy_mean": 0.6937894594974868,
+  "accuracy_std": 0.07955693384794188,
+  "accuracy_per_target": {
+    "KuHar": 0.625,
+    "MotionSense": 0.7796610169491526,
+    "RealWorld-Thigh": 0.7577639751552795,
+    "RealWorld-Waist": 0.5995370370370371,
+    "UCI": 0.6434782608695652,
+    "WISDM": 0.7572964669738863
+  },
+  "f1_macro_mean": 0.6409111589474551,
+  "f1_macro_std": 0.09703049656140417,
+  "f1_per_target": {
+    "KuHar": 0.6124237939588523,
+    "MotionSense": 0.7643654348061805,
+    "RealWorld-Thigh": 0.750740635961388,
+    "RealWorld-Waist": 0.5634278854226743,
+    "UCI": 0.6265070731868664,
+    "WISDM": 0.5280021303487695
+  },
+  "total_time_seconds": 9881.802341222763,
+  "srr": 0.0,
+  "gsp": 14795528
+}

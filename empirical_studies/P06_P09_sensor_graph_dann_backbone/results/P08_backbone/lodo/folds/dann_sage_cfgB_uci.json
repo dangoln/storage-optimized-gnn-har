@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sage_cfgB",
+  "target_dataset": "UCI",
+  "accuracy": 0.6898550724637681,
+  "f1_macro": 0.6586949006386646,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 197.83978629112244,
+  "gsp": 1031040,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.7924060821533203,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

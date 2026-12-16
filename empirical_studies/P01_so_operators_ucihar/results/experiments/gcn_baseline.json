@@ -1,0 +1,100 @@
+{
+  "experiment_name": "GCN-BASELINE",
+  "model_type": "gcn",
+  "graph_type": "baseline",
+  "config": {
+    "data_path": "data/UCIHAR",
+    "batch_size": 16,
+    "val_split": 0.2,
+    "knn_neighbors": 5,
+    "graph_type": "baseline",
+    "feature_window_size": 5,
+    "red_drop_ratio": 0.3,
+    "nc_ratio": 0.5,
+    "gs_ratio": 0.7,
+    "aw_variance_threshold": 0.1,
+    "epochs": 50,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "log_interval": 5,
+    "patience": 15,
+    "hidden_channels": 128,
+    "gat_learning_rate": 0.001,
+    "gat_eta_min": 1e-05,
+    "device": "mps",
+    "seed": 42
+  },
+  "final_results": {
+    "test_accuracy": 0.9005768578215134,
+    "test_f1_macro": 0.9006155004315479,
+    "gsp": 5257614,
+    "total_nodes": 752768,
+    "model_size_mb": 0.10033893585205078,
+    "data_size_mb": 261.17935943603516,
+    "total_deployment_mb": 261.2796983718872,
+    "inference_memory_mb": 1.5180892944335938,
+    "srr": 0.0,
+    "tsc": 0.0,
+    "edge_reduction_pct": 0.0,
+    "data_reduction_pct": 0.0
+  },
+  "per_class_accuracy": [
+    0.9536290322580645,
+    0.9851380042462845,
+    0.930952380952381,
+    0.7413441955193483,
+    0.849624060150376,
+    0.9497206703910615
+  ],
+  "confusion_matrix": [
+    [
+      473,
+      2,
+      21,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      464,
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      17,
+      12,
+      391,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      24,
+      0,
+      364,
+      103,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      77,
+      452,
+      0
+    ],
+    [
+      0,
+      27,
+      0,
+      0,
+      0,
+      510
+    ]
+  ],
+  "training_time_seconds": 137.31732726097107
+}

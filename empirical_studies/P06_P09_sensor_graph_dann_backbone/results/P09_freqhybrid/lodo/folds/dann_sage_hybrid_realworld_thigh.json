@@ -1,0 +1,14 @@
+{
+  "experiment_name": "dann_sage_hybrid",
+  "target_dataset": "RealWorld-Thigh",
+  "accuracy": 0.6739130434782609,
+  "f1_macro": 0.6578264531478052,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 228.7203471660614,
+  "gsp": 793500,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.2184314727783203,
+  "srr": 0.0
+}

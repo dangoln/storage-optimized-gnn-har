@@ -1,0 +1,74 @@
+{
+  "experiment_name": "gin_baseline_freq",
+  "target_dataset": "KuHar",
+  "accuracy": 0.5347222222222222,
+  "f1_macro": 0.5185696566131349,
+  "per_class_accuracy": [
+    0.6666666666666666,
+    0.6666666666666666,
+    0.3333333333333333,
+    0.25,
+    0.2916666666666667,
+    1.0
+  ],
+  "confusion_matrix": [
+    [
+      16,
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      16,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      8,
+      0,
+      16,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      6,
+      9,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      7,
+      17
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      24
+    ]
+  ],
+  "training_time_seconds": 1448.064599275589,
+  "gsp": 14795528,
+  "total_nodes": 2123760,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.36971569061279297,
+  "data_size_mb": 809.0699462890625,
+  "total_deployment_mb": 809.4396619796753,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

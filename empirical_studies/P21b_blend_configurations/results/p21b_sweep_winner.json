@@ -1,0 +1,39 @@
+{
+  "overall_winner": "topk9_a0.5",
+  "best_new": "topk9_a0.6",
+  "locked": "topk9_a0.5",
+  "configs": {
+    "topk9_a0.5": {
+      "src_val": 0.8222876094549276,
+      "tgt_test_gnn_fyi": 0.7466972169141394
+    },
+    "topk6_a1.0": {
+      "src_val": 0.7995396642871834,
+      "tgt_test_gnn_fyi": 0.7153313379948454
+    },
+    "topk9_a1.0": {
+      "src_val": 0.8051046712488894,
+      "tgt_test_gnn_fyi": 0.7138742061511096
+    },
+    "topk12_a1.0": {
+      "src_val": 0.7988447487392308,
+      "tgt_test_gnn_fyi": 0.7168716497028821
+    },
+    "topk12_a0.5": {
+      "src_val": 0.8021728403073753,
+      "tgt_test_gnn_fyi": 0.725180823756459
+    },
+    "topk9_a0.6": {
+      "src_val": 0.8217691853438667,
+      "tgt_test_gnn_fyi": 0.7210434940911358
+    },
+    "topk9_a0.8": {
+      "src_val": 0.817669229146193,
+      "tgt_test_gnn_fyi": 0.7201001533876273
+    },
+    "topk12_a0.8": {
+      "src_val": 0.7987256309931157,
+      "tgt_test_gnn_fyi": 0.7168544148543895
+    }
+  }
+}

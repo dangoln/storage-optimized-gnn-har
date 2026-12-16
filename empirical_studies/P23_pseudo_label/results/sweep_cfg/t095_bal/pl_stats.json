@@ -1,0 +1,78 @@
+{
+  "KuHar": {
+    "n_selected": 391,
+    "n_pool": 1392,
+    "coverage": 0.28089080459770116,
+    "precision_diagnostic": 0.9309462915601023,
+    "class_counts": {
+      "2": 107,
+      "3": 30,
+      "4": 127,
+      "5": 127
+    }
+  },
+  "MotionSense": {
+    "n_selected": 638,
+    "n_pool": 3558,
+    "coverage": 0.17931422147273748,
+    "precision_diagnostic": 0.9952978056426333,
+    "class_counts": {
+      "0": 4,
+      "1": 2,
+      "2": 168,
+      "3": 128,
+      "4": 168,
+      "5": 168
+    }
+  },
+  "RealWorld-Thigh": {
+    "n_selected": 2683,
+    "n_pool": 10338,
+    "coverage": 0.2595279551170439,
+    "precision_diagnostic": 0.8833395452851286,
+    "class_counts": {
+      "0": 687,
+      "1": 14,
+      "2": 687,
+      "3": 537,
+      "4": 71,
+      "5": 687
+    }
+  },
+  "RealWorld-Waist": {
+    "n_selected": 2017,
+    "n_pool": 10332,
+    "coverage": 0.19521873790166472,
+    "precision_diagnostic": 0.9687654933068914,
+    "class_counts": {
+      "2": 266,
+      "3": 699,
+      "4": 353,
+      "5": 699
+    }
+  },
+  "UCI": {
+    "n_selected": 580,
+    "n_pool": 2420,
+    "coverage": 0.2396694214876033,
+    "precision_diagnostic": 0.9844827586206897,
+    "class_counts": {
+      "2": 161,
+      "3": 209,
+      "4": 209,
+      "5": 1
+    }
+  },
+  "WISDM": {
+    "n_selected": 1387,
+    "n_pool": 8748,
+    "coverage": 0.15855052583447646,
+    "precision_diagnostic": 0.6099495313626532,
+    "class_counts": {
+      "2": 424,
+      "3": 156,
+      "4": 383,
+      "5": 424
+    }
+  }
+}

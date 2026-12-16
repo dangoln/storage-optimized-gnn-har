@@ -1,0 +1,60 @@
+{
+  "experiment_name": "gin_baseline_hybrid",
+  "target_dataset": "UCI",
+  "accuracy": 0.7057971014492753,
+  "f1_macro": 0.690355731598025,
+  "per_class_accuracy": [
+    0.8188405797101449,
+    0.30434782608695654,
+    0.5434782608695652,
+    0.9565217391304348,
+    0.9057971014492754
+  ],
+  "confusion_matrix": [
+    [
+      113,
+      25,
+      0,
+      0,
+      0
+    ],
+    [
+      96,
+      42,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      75,
+      0,
+      63
+    ],
+    [
+      0,
+      0,
+      0,
+      132,
+      6
+    ],
+    [
+      0,
+      0,
+      5,
+      8,
+      125
+    ]
+  ],
+  "training_time_seconds": 2343.1216604709625,
+  "gsp": 14365824,
+  "total_nodes": 2062080,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.39022350311279297,
+  "data_size_mb": 1115.953125,
+  "total_deployment_mb": 1116.3433485031128,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

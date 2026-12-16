@@ -1,0 +1,14 @@
+{
+  "experiment_name": "dann_sage_p12_dualview",
+  "target_dataset": "KuHar",
+  "accuracy": 0.5833333333333334,
+  "f1_macro": 0.5231019380985064,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 452.07206654548645,
+  "gsp": 1061880,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.40913963317871094,
+  "srr": 0.0
+}

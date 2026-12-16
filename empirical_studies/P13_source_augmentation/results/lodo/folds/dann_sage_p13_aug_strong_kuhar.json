@@ -1,0 +1,14 @@
+{
+  "experiment_name": "dann_sage_p13_aug_strong",
+  "target_dataset": "KuHar",
+  "accuracy": 0.625,
+  "f1_macro": 0.5690399354853941,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 1572.0425374507904,
+  "gsp": 4247520,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.2184314727783203,
+  "srr": 0.0
+}

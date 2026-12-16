@@ -1,0 +1,36 @@
+{
+  "phase": "P18b_feature_alignment_vs_source_only",
+  "base_label": "source-only",
+  "da_label": "coral",
+  "folds": [
+    "WISDM"
+  ],
+  "base": {
+    "best_w": 0.5,
+    "mean_acc": 0.7415514592933948,
+    "per_fold": {
+      "WISDM": 0.7415514592933948
+    }
+  },
+  "da": {
+    "best_w": 0.0,
+    "mean_acc": 0.7123655913978495,
+    "per_fold": {
+      "WISDM": 0.7123655913978495
+    }
+  },
+  "delta_pp": {
+    "WISDM": -2.9185867895545337
+  },
+  "mean_delta_pp": -2.9185867895545337,
+  "gate": {
+    "keep_mean_pp": 1.0,
+    "collapse_pp": -2.0,
+    "worst_fold": "WISDM",
+    "worst_delta_pp": -2.9185867895545337,
+    "keep": false
+  },
+  "reference": {
+    "P17_source_only": 0.7688
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sensor_graph_gin",
+  "target_dataset": "MotionSense",
+  "accuracy": 0.716572504708098,
+  "f1_macro": 0.7239091509946575,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 404.7321968078613,
+  "gsp": 996900,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.22026634216308594,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

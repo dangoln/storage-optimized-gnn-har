@@ -1,0 +1,449 @@
+{
+  "definition": "per dataset, all splits pooled; prior = physical 9-edge graph",
+  "configs": {
+    "topk9_a0.5": {
+      "topk": 9,
+      "alpha": 0.5,
+      "per_dataset": {
+        "KuHar": {
+          "windows": 1968,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 0.0
+        },
+        "MotionSense": {
+          "windows": 5040,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 0.0
+        },
+        "RealWorld-Thigh": {
+          "windows": 15090,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 0.0
+        },
+        "RealWorld-Waist": {
+          "windows": 14778,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 0.0
+        },
+        "UCI": {
+          "windows": 3450,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 0.0
+        },
+        "WISDM": {
+          "windows": 12296,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 0.0
+        }
+      },
+      "overall": {
+        "pct_windows_prior_edge_dropped": 0.0,
+        "mean_prior_edges_dropped": 0.0,
+        "mean_nonprior_edges": 0.0,
+        "windows": 52622
+      }
+    },
+    "topk6_a1.0": {
+      "topk": 6,
+      "alpha": 1.0,
+      "per_dataset": {
+        "KuHar": {
+          "windows": 1968,
+          "pct_windows_prior_edge_dropped": 100.0,
+          "mean_prior_edges_dropped": 5.287093495934959,
+          "mean_nonprior_edges": 2.2870934959349594
+        },
+        "MotionSense": {
+          "windows": 5040,
+          "pct_windows_prior_edge_dropped": 100.0,
+          "mean_prior_edges_dropped": 4.631746031746032,
+          "mean_nonprior_edges": 1.6317460317460317
+        },
+        "RealWorld-Thigh": {
+          "windows": 15090,
+          "pct_windows_prior_edge_dropped": 100.0,
+          "mean_prior_edges_dropped": 4.991915175612989,
+          "mean_nonprior_edges": 1.9919151756129887
+        },
+        "RealWorld-Waist": {
+          "windows": 14778,
+          "pct_windows_prior_edge_dropped": 100.0,
+          "mean_prior_edges_dropped": 5.453241304642035,
+          "mean_nonprior_edges": 2.4532413046420354
+        },
+        "UCI": {
+          "windows": 3450,
+          "pct_windows_prior_edge_dropped": 100.0,
+          "mean_prior_edges_dropped": 4.890434782608696,
+          "mean_nonprior_edges": 1.8904347826086956
+        },
+        "WISDM": {
+          "windows": 12296,
+          "pct_windows_prior_edge_dropped": 100.0,
+          "mean_prior_edges_dropped": 4.893217306441119,
+          "mean_nonprior_edges": 1.893217306441119
+        }
+      },
+      "overall": {
+        "pct_windows_prior_edge_dropped": 100.0,
+        "mean_prior_edges_dropped": 5.068298430314317,
+        "mean_nonprior_edges": 2.068298430314317,
+        "windows": 52622
+      }
+    },
+    "topk9_a1.0": {
+      "topk": 9,
+      "alpha": 1.0,
+      "per_dataset": {
+        "KuHar": {
+          "windows": 1968,
+          "pct_windows_prior_edge_dropped": 99.94918699186992,
+          "mean_prior_edges_dropped": 3.5071138211382116,
+          "mean_nonprior_edges": 3.5071138211382116
+        },
+        "MotionSense": {
+          "windows": 5040,
+          "pct_windows_prior_edge_dropped": 99.96031746031746,
+          "mean_prior_edges_dropped": 3.0166666666666666,
+          "mean_nonprior_edges": 3.0166666666666666
+        },
+        "RealWorld-Thigh": {
+          "windows": 15090,
+          "pct_windows_prior_edge_dropped": 99.95361166335321,
+          "mean_prior_edges_dropped": 3.3065606361829025,
+          "mean_nonprior_edges": 3.3065606361829025
+        },
+        "RealWorld-Waist": {
+          "windows": 14778,
+          "pct_windows_prior_edge_dropped": 99.99323318446339,
+          "mean_prior_edges_dropped": 3.642847475977805,
+          "mean_nonprior_edges": 3.642847475977805
+        },
+        "UCI": {
+          "windows": 3450,
+          "pct_windows_prior_edge_dropped": 99.8840579710145,
+          "mean_prior_edges_dropped": 3.1936231884057973,
+          "mean_nonprior_edges": 3.1936231884057973
+        },
+        "WISDM": {
+          "windows": 12296,
+          "pct_windows_prior_edge_dropped": 99.93493819128172,
+          "mean_prior_edges_dropped": 3.2274723487312946,
+          "mean_nonprior_edges": 3.2274723487312946
+        }
+      },
+      "overall": {
+        "pct_windows_prior_edge_dropped": 99.95629204515222,
+        "mean_prior_edges_dropped": 3.354851582988104,
+        "mean_nonprior_edges": 3.354851582988104,
+        "windows": 52622
+      }
+    },
+    "topk12_a1.0": {
+      "topk": 12,
+      "alpha": 1.0,
+      "per_dataset": {
+        "KuHar": {
+          "windows": 1968,
+          "pct_windows_prior_edge_dropped": 95.32520325203252,
+          "mean_prior_edges_dropped": 1.771341463414634,
+          "mean_nonprior_edges": 4.771341463414634
+        },
+        "MotionSense": {
+          "windows": 5040,
+          "pct_windows_prior_edge_dropped": 90.83333333333333,
+          "mean_prior_edges_dropped": 1.4865079365079366,
+          "mean_nonprior_edges": 4.4865079365079366
+        },
+        "RealWorld-Thigh": {
+          "windows": 15090,
+          "pct_windows_prior_edge_dropped": 93.41948310139165,
+          "mean_prior_edges_dropped": 1.6377733598409543,
+          "mean_nonprior_edges": 4.6377733598409545
+        },
+        "RealWorld-Waist": {
+          "windows": 14778,
+          "pct_windows_prior_edge_dropped": 95.69630531871701,
+          "mean_prior_edges_dropped": 1.8245364731357423,
+          "mean_nonprior_edges": 4.824536473135742
+        },
+        "UCI": {
+          "windows": 3450,
+          "pct_windows_prior_edge_dropped": 91.44927536231884,
+          "mean_prior_edges_dropped": 1.5794202898550724,
+          "mean_nonprior_edges": 4.579420289855072
+        },
+        "WISDM": {
+          "windows": 12296,
+          "pct_windows_prior_edge_dropped": 93.6890045543266,
+          "mean_prior_edges_dropped": 1.6152407286922577,
+          "mean_nonprior_edges": 4.615240728692258
+        }
+      },
+      "overall": {
+        "pct_windows_prior_edge_dropped": 93.81627456197027,
+        "mean_prior_edges_dropped": 1.671639238341378,
+        "mean_nonprior_edges": 4.6716392383413785,
+        "windows": 52622
+      }
+    },
+    "topk12_a0.5": {
+      "topk": 12,
+      "alpha": 0.5,
+      "per_dataset": {
+        "KuHar": {
+          "windows": 1968,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        },
+        "MotionSense": {
+          "windows": 5040,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        },
+        "RealWorld-Thigh": {
+          "windows": 15090,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        },
+        "RealWorld-Waist": {
+          "windows": 14778,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        },
+        "UCI": {
+          "windows": 3450,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        },
+        "WISDM": {
+          "windows": 12296,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        }
+      },
+      "overall": {
+        "pct_windows_prior_edge_dropped": 0.0,
+        "mean_prior_edges_dropped": 0.0,
+        "mean_nonprior_edges": 3.0,
+        "windows": 52622
+      }
+    },
+    "topk9_a0.6": {
+      "topk": 9,
+      "alpha": 0.6,
+      "per_dataset": {
+        "KuHar": {
+          "windows": 1968,
+          "pct_windows_prior_edge_dropped": 2.8455284552845526,
+          "mean_prior_edges_dropped": 0.029471544715447155,
+          "mean_nonprior_edges": 0.029471544715447155
+        },
+        "MotionSense": {
+          "windows": 5040,
+          "pct_windows_prior_edge_dropped": 1.1706349206349207,
+          "mean_prior_edges_dropped": 0.011706349206349206,
+          "mean_nonprior_edges": 0.011706349206349206
+        },
+        "RealWorld-Thigh": {
+          "windows": 15090,
+          "pct_windows_prior_edge_dropped": 3.081510934393638,
+          "mean_prior_edges_dropped": 0.03127899271040424,
+          "mean_nonprior_edges": 0.03127899271040424
+        },
+        "RealWorld-Waist": {
+          "windows": 14778,
+          "pct_windows_prior_edge_dropped": 4.743537691162539,
+          "mean_prior_edges_dropped": 0.04777371768845581,
+          "mean_nonprior_edges": 0.04777371768845581
+        },
+        "UCI": {
+          "windows": 3450,
+          "pct_windows_prior_edge_dropped": 1.7681159420289854,
+          "mean_prior_edges_dropped": 0.01855072463768116,
+          "mean_nonprior_edges": 0.01855072463768116
+        },
+        "WISDM": {
+          "windows": 12296,
+          "pct_windows_prior_edge_dropped": 2.9196486662329213,
+          "mean_prior_edges_dropped": 0.030091086532205595,
+          "mean_nonprior_edges": 0.030091086532205595
+        }
+      },
+      "overall": {
+        "pct_windows_prior_edge_dropped": 3.2324883128729427,
+        "mean_prior_edges_dropped": 0.032856979970354604,
+        "mean_nonprior_edges": 0.032856979970354604,
+        "windows": 52622
+      },
+      "pct_windows_differ_from": {
+        "topk9_a0.5": 3.2324883128729427
+      }
+    },
+    "topk9_a0.8": {
+      "topk": 9,
+      "alpha": 0.8,
+      "per_dataset": {
+        "KuHar": {
+          "windows": 1968,
+          "pct_windows_prior_edge_dropped": 72.0528455284553,
+          "mean_prior_edges_dropped": 1.0955284552845528,
+          "mean_nonprior_edges": 1.0955284552845528
+        },
+        "MotionSense": {
+          "windows": 5040,
+          "pct_windows_prior_edge_dropped": 68.84920634920636,
+          "mean_prior_edges_dropped": 0.952579365079365,
+          "mean_nonprior_edges": 0.952579365079365
+        },
+        "RealWorld-Thigh": {
+          "windows": 15090,
+          "pct_windows_prior_edge_dropped": 77.9324055666004,
+          "mean_prior_edges_dropped": 1.2231278992710404,
+          "mean_nonprior_edges": 1.2231278992710404
+        },
+        "RealWorld-Waist": {
+          "windows": 14778,
+          "pct_windows_prior_edge_dropped": 80.65367438083638,
+          "mean_prior_edges_dropped": 1.2890106915685478,
+          "mean_nonprior_edges": 1.2890106915685478
+        },
+        "UCI": {
+          "windows": 3450,
+          "pct_windows_prior_edge_dropped": 67.94202898550724,
+          "mean_prior_edges_dropped": 0.9878260869565217,
+          "mean_nonprior_edges": 0.9878260869565217
+        },
+        "WISDM": {
+          "windows": 12296,
+          "pct_windows_prior_edge_dropped": 76.59401431359791,
+          "mean_prior_edges_dropped": 1.187052700065062,
+          "mean_nonprior_edges": 1.187052700065062
+        }
+      },
+      "overall": {
+        "pct_windows_prior_edge_dropped": 76.63904830679184,
+        "mean_prior_edges_dropped": 1.1870890502071376,
+        "mean_nonprior_edges": 1.1870890502071376,
+        "windows": 52622
+      },
+      "pct_windows_differ_from": {
+        "topk9_a0.5": 76.63904830679184
+      }
+    },
+    "topk12_a0.8": {
+      "topk": 12,
+      "alpha": 0.8,
+      "per_dataset": {
+        "KuHar": {
+          "windows": 1968,
+          "pct_windows_prior_edge_dropped": 4.115853658536586,
+          "mean_prior_edges_dropped": 0.04420731707317073,
+          "mean_nonprior_edges": 3.044207317073171
+        },
+        "MotionSense": {
+          "windows": 5040,
+          "pct_windows_prior_edge_dropped": 2.9365079365079363,
+          "mean_prior_edges_dropped": 0.031746031746031744,
+          "mean_nonprior_edges": 3.0317460317460316
+        },
+        "RealWorld-Thigh": {
+          "windows": 15090,
+          "pct_windows_prior_edge_dropped": 8.084824387011267,
+          "mean_prior_edges_dropped": 0.08833664678595096,
+          "mean_nonprior_edges": 3.088336646785951
+        },
+        "RealWorld-Waist": {
+          "windows": 14778,
+          "pct_windows_prior_edge_dropped": 3.8164839626471783,
+          "mean_prior_edges_dropped": 0.03958587088915956,
+          "mean_nonprior_edges": 3.0395858708891597
+        },
+        "UCI": {
+          "windows": 3450,
+          "pct_windows_prior_edge_dropped": 3.91304347826087,
+          "mean_prior_edges_dropped": 0.04057971014492753,
+          "mean_nonprior_edges": 3.0405797101449274
+        },
+        "WISDM": {
+          "windows": 12296,
+          "pct_windows_prior_edge_dropped": 8.563760572543917,
+          "mean_prior_edges_dropped": 0.0935263500325309,
+          "mean_nonprior_edges": 3.0935263500325307
+        }
+      },
+      "overall": {
+        "pct_windows_prior_edge_dropped": 6.083007107293527,
+        "mean_prior_edges_dropped": 0.0656569495648208,
+        "mean_nonprior_edges": 3.0656569495648207,
+        "windows": 52622
+      },
+      "pct_windows_differ_from": {
+        "topk12_a0.5": 6.083007107293527
+      }
+    },
+    "topk12_a0.6": {
+      "topk": 12,
+      "alpha": 0.6,
+      "per_dataset": {
+        "KuHar": {
+          "windows": 1968,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        },
+        "MotionSense": {
+          "windows": 5040,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        },
+        "RealWorld-Thigh": {
+          "windows": 15090,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        },
+        "RealWorld-Waist": {
+          "windows": 14778,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        },
+        "UCI": {
+          "windows": 3450,
+          "pct_windows_prior_edge_dropped": 0.0,
+          "mean_prior_edges_dropped": 0.0,
+          "mean_nonprior_edges": 3.0
+        },
+        "WISDM": {
+          "windows": 12296,
+          "pct_windows_prior_edge_dropped": 0.016265452179570594,
+          "mean_prior_edges_dropped": 0.00016265452179570593,
+          "mean_nonprior_edges": 3.000162654521796
+        }
+      },
+      "overall": {
+        "pct_windows_prior_edge_dropped": 0.003800691725894113,
+        "mean_prior_edges_dropped": 3.8006917258941126e-05,
+        "mean_nonprior_edges": 3.0000380069172587,
+        "windows": 52622
+      },
+      "pct_windows_differ_from": {
+        "topk12_a0.5": 0.0038006917258941128
+      }
+    }
+  }
+}

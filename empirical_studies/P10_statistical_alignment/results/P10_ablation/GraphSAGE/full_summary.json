@@ -1,0 +1,15 @@
+{
+  "experiment_name": "GraphSAGE_baseline",
+  "gnn_variant": "GraphSAGE",
+  "so_technique": "none",
+  "alignment_method": "coral_mmd",
+  "accuracy_mean": NaN,
+  "accuracy_std": NaN,
+  "f1_macro_mean": NaN,
+  "f1_macro_std": NaN,
+  "accuracy_per_target": {},
+  "f1_per_target": {},
+  "per_target_details": {},
+  "ablation_name": "full",
+  "ablation_description": "All improvements enabled"
+}

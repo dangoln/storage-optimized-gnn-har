@@ -1,0 +1,74 @@
+{
+  "experiment_name": "gat_baseline_hybrid",
+  "target_dataset": "KuHar",
+  "accuracy": 0.5972222222222222,
+  "f1_macro": 0.5532960068254186,
+  "per_class_accuracy": [
+    0.8333333333333334,
+    0.7083333333333334,
+    0.75,
+    0.08333333333333333,
+    0.20833333333333334,
+    1.0
+  ],
+  "confusion_matrix": [
+    [
+      20,
+      3,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      7,
+      17,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      18,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      8,
+      2,
+      10,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      5,
+      19
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      24
+    ]
+  ],
+  "training_time_seconds": 3130.3979749679565,
+  "gsp": 14795528,
+  "total_nodes": 2123760,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.5714960098266602,
+  "data_size_mb": 1149.3330078125,
+  "total_deployment_mb": 1149.9045038223267,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

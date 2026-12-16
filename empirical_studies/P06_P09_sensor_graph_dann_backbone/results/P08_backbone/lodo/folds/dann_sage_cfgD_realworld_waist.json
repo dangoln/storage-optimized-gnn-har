@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sage_cfgD",
+  "target_dataset": "RealWorld-Waist",
+  "accuracy": 0.6608796296296297,
+  "f1_macro": 0.6709080769948162,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 321.54374265670776,
+  "gsp": 793680,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.9183826446533203,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

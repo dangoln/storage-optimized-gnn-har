@@ -1,0 +1,701 @@
+{
+  "config": {
+    "paths": {
+      "project_path": "/content/drive/MyDrive/Thesis/SO_Experiments/DAGHAR/Project_ConvNet_DAGHAR",
+      "data_path": "/content/drive/MyDrive/HAR-Datasets/DAGHAR/standardized_view",
+      "results_dir": "results",
+      "run_name": "run2"
+    },
+    "data": {
+      "datasets": [
+        "KuHar",
+        "MotionSense",
+        "RealWorld_thigh",
+        "RealWorld_waist",
+        "UCI",
+        "WISDM"
+      ],
+      "folder_name_map": {
+        "KuHar": "KuHar",
+        "MotionSense": "MotionSense",
+        "RealWorld_thigh": "RealWorld-Thigh",
+        "RealWorld_waist": "RealWorld-Waist",
+        "UCI": "UCI",
+        "WISDM": "WISDM"
+      },
+      "channels": [
+        "accel-x",
+        "accel-y",
+        "accel-z",
+        "gyro-x",
+        "gyro-y",
+        "gyro-z"
+      ],
+      "window_size": 60,
+      "label_column": "standard activity code",
+      "input_view": "frequency",
+      "fft_drop_dc": false,
+      "fft_magnitude": "log",
+      "fft_window": "hann",
+      "class_names": [
+        "sit",
+        "stand",
+        "walk",
+        "stair up",
+        "stair down",
+        "run"
+      ],
+      "num_classes": 6,
+      "normalize": "auto"
+    },
+    "model": {
+      "name": "DeepConvLSTM",
+      "in_channels": 6,
+      "num_classes": 6,
+      "window_size": 31,
+      "num_conv_layers": 4,
+      "num_filters": 64,
+      "filter_size": 5,
+      "num_lstm_layers": 2,
+      "lstm_hidden": 128,
+      "dropout": 0.5
+    },
+    "train": {
+      "optimizer": "rmsprop",
+      "learning_rate": 0.001,
+      "rho": 0.9,
+      "batch_size": 100,
+      "max_epochs": 100,
+      "early_stopping_patience": 20,
+      "model_selection_metric": "val_acc",
+      "weight_init": "orthogonal",
+      "num_workers": 2,
+      "seed": 42,
+      "device": "cuda"
+    },
+    "lodo": {
+      "source_train_split": "train",
+      "source_val_split": "validation",
+      "target_eval_split": "test",
+      "target_eval_splits": [
+        "test"
+      ]
+    }
+  },
+  "per_fold": {
+    "KuHar": {
+      "accuracy": 0.5902777777777778,
+      "f1_weighted": 0.5628594210486946,
+      "f1_macro": 0.5628594210486946,
+      "f1_per_class": [
+        0.7384615384615385,
+        0.45161290322580644,
+        0.4878048780487805,
+        0.631578947368421,
+        0.3404255319148936,
+        0.7272727272727273
+      ],
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          17,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          2,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          12,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          16
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ]
+      ],
+      "best_epoch": 18,
+      "meta": {
+        "target": "KuHar",
+        "sources": [
+          "MotionSense",
+          "RealWorld_thigh",
+          "RealWorld_waist",
+          "UCI",
+          "WISDM"
+        ],
+        "input_view": "frequency",
+        "seq_len": 31,
+        "normalize": "zscore_feature",
+        "fft_magnitude": "log",
+        "fft_window": "hann",
+        "fft_drop_dc": false,
+        "n_train": 35396,
+        "n_val": 5412,
+        "n_test": 144,
+        "train_class_counts": [
+          6709,
+          6709,
+          6709,
+          4522,
+          4522,
+          6225
+        ],
+        "test_class_counts": [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      }
+    },
+    "MotionSense": {
+      "accuracy": 0.8408662900188324,
+      "f1_weighted": 0.8362797619554315,
+      "f1_macro": 0.8362797619554315,
+      "f1_per_class": [
+        0.9065934065934066,
+        0.8823529411764706,
+        0.8854166666666666,
+        0.8152866242038217,
+        0.6708860759493671,
+        0.8571428571428571
+      ],
+      "confusion_matrix": [
+        [
+          165,
+          12,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          21,
+          150,
+          0,
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          170,
+          1,
+          5,
+          1
+        ],
+        [
+          1,
+          1,
+          15,
+          128,
+          27,
+          5
+        ],
+        [
+          0,
+          0,
+          20,
+          8,
+          106,
+          43
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          1,
+          174
+        ]
+      ],
+      "best_epoch": 34,
+      "meta": {
+        "target": "MotionSense",
+        "sources": [
+          "KuHar",
+          "RealWorld_thigh",
+          "RealWorld_waist",
+          "UCI",
+          "WISDM"
+        ],
+        "input_view": "frequency",
+        "seq_len": 31,
+        "normalize": "zscore_feature",
+        "fft_magnitude": "log",
+        "fft_window": "hann",
+        "fft_drop_dc": false,
+        "n_train": 33230,
+        "n_val": 5424,
+        "n_test": 1062,
+        "train_class_counts": [
+          6348,
+          6348,
+          6348,
+          4161,
+          4161,
+          5864
+        ],
+        "test_class_counts": [
+          177,
+          177,
+          177,
+          177,
+          177,
+          177
+        ]
+      }
+    },
+    "RealWorld_thigh": {
+      "accuracy": 0.7063492063492064,
+      "f1_weighted": 0.6925011994873859,
+      "f1_macro": 0.6925011994873859,
+      "f1_per_class": [
+        0.6720351390922401,
+        0.36176470588235293,
+        0.7687016337059329,
+        0.8132118451025057,
+        0.7048567870485679,
+        0.8344370860927153
+      ],
+      "confusion_matrix": [
+        [
+          459,
+          16,
+          2,
+          1,
+          0,
+          5
+        ],
+        [
+          341,
+          123,
+          1,
+          1,
+          0,
+          17
+        ],
+        [
+          7,
+          4,
+          447,
+          11,
+          8,
+          6
+        ],
+        [
+          23,
+          5,
+          62,
+          357,
+          24,
+          12
+        ],
+        [
+          10,
+          3,
+          161,
+          21,
+          283,
+          5
+        ],
+        [
+          43,
+          46,
+          7,
+          4,
+          5,
+          378
+        ]
+      ],
+      "best_epoch": 26,
+      "meta": {
+        "target": "RealWorld_thigh",
+        "sources": [
+          "KuHar",
+          "MotionSense",
+          "RealWorld_waist",
+          "UCI",
+          "WISDM"
+        ],
+        "input_view": "frequency",
+        "seq_len": 31,
+        "normalize": "zscore_feature",
+        "fft_magnitude": "log",
+        "fft_window": "hann",
+        "fft_drop_dc": false,
+        "n_train": 26450,
+        "n_val": 3990,
+        "n_test": 2898,
+        "train_class_counts": [
+          5218,
+          5218,
+          5218,
+          3031,
+          3031,
+          4734
+        ],
+        "test_class_counts": [
+          483,
+          483,
+          483,
+          483,
+          483,
+          483
+        ]
+      }
+    },
+    "RealWorld_waist": {
+      "accuracy": 0.6793981481481481,
+      "f1_weighted": 0.6764445530206705,
+      "f1_macro": 0.6764445530206706,
+      "f1_per_class": [
+        0.34110787172011664,
+        0.5552699228791774,
+        0.828752642706131,
+        0.8153310104529616,
+        0.7231920199501247,
+        0.7950138504155124
+      ],
+      "confusion_matrix": [
+        [
+          117,
+          313,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          108,
+          324,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          11,
+          392,
+          21,
+          4,
+          0
+        ],
+        [
+          8,
+          9,
+          37,
+          351,
+          27,
+          0
+        ],
+        [
+          5,
+          6,
+          80,
+          48,
+          290,
+          3
+        ],
+        [
+          12,
+          72,
+          5,
+          7,
+          49,
+          287
+        ]
+      ],
+      "best_epoch": 25,
+      "meta": {
+        "target": "RealWorld_waist",
+        "sources": [
+          "KuHar",
+          "MotionSense",
+          "RealWorld_thigh",
+          "UCI",
+          "WISDM"
+        ],
+        "input_view": "frequency",
+        "seq_len": 31,
+        "normalize": "zscore_feature",
+        "fft_magnitude": "log",
+        "fft_window": "hann",
+        "fft_drop_dc": false,
+        "n_train": 26456,
+        "n_val": 3990,
+        "n_test": 2592,
+        "train_class_counts": [
+          5219,
+          5219,
+          5219,
+          3032,
+          3032,
+          4735
+        ],
+        "test_class_counts": [
+          432,
+          432,
+          432,
+          432,
+          432,
+          432
+        ]
+      }
+    },
+    "UCI": {
+      "accuracy": 0.7710144927536232,
+      "f1_weighted": 0.7680102436350513,
+      "f1_macro": 0.6400085363625427,
+      "f1_per_class": [
+        0.7328767123287672,
+        0.7,
+        0.7272727272727273,
+        0.9010238907849829,
+        0.7788778877887789,
+        0.0
+      ],
+      "confusion_matrix": [
+        [
+          107,
+          31,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          47,
+          91,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          84,
+          9,
+          45,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          132,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          14,
+          118,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "best_epoch": 11,
+      "meta": {
+        "target": "UCI",
+        "sources": [
+          "KuHar",
+          "MotionSense",
+          "RealWorld_thigh",
+          "RealWorld_waist",
+          "WISDM"
+        ],
+        "input_view": "frequency",
+        "seq_len": 31,
+        "normalize": "zscore_feature",
+        "fft_magnitude": "log",
+        "fft_window": "hann",
+        "fft_drop_dc": false,
+        "n_train": 34368,
+        "n_val": 5504,
+        "n_test": 690,
+        "train_class_counts": [
+          6457,
+          6457,
+          6457,
+          4270,
+          4270,
+          6457
+        ],
+        "test_class_counts": [
+          138,
+          138,
+          138,
+          138,
+          138,
+          0
+        ]
+      }
+    },
+    "WISDM": {
+      "accuracy": 0.7319508448540707,
+      "f1_weighted": 0.7712046971971774,
+      "f1_macro": 0.5141364647981183,
+      "f1_per_class": [
+        0.6984352773826458,
+        0.641156462585034,
+        0.7790055248618785,
+        0.0,
+        0.0,
+        0.9662215239591516
+      ],
+      "confusion_matrix": [
+        [
+          491,
+          148,
+          1,
+          4,
+          4,
+          3
+        ],
+        [
+          264,
+          377,
+          2,
+          2,
+          2,
+          4
+        ],
+        [
+          0,
+          0,
+          423,
+          75,
+          153,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          8,
+          19,
+          615
+        ]
+      ],
+      "best_epoch": 8,
+      "meta": {
+        "target": "WISDM",
+        "sources": [
+          "KuHar",
+          "MotionSense",
+          "RealWorld_thigh",
+          "RealWorld_waist",
+          "UCI"
+        ],
+        "input_view": "frequency",
+        "seq_len": 31,
+        "normalize": "zscore_feature",
+        "fft_magnitude": "log",
+        "fft_window": "hann",
+        "fft_drop_dc": false,
+        "n_train": 28040,
+        "n_val": 4900,
+        "n_test": 2604,
+        "train_class_counts": [
+          4754,
+          4754,
+          4754,
+          4754,
+          4754,
+          4270
+        ],
+        "test_class_counts": [
+          651,
+          651,
+          651,
+          0,
+          0,
+          651
+        ]
+      }
+    }
+  },
+  "summary": {
+    "accuracy": {
+      "mean": 0.7199761266502765,
+      "std": 0.07747759599426035,
+      "min": 0.5902777777777778,
+      "max": 0.8408662900188324
+    },
+    "f1_weighted": {
+      "mean": 0.7178833127240685,
+      "std": 0.08733787638015562,
+      "min": 0.5628594210486946,
+      "max": 0.8362797619554315
+    },
+    "f1_macro": {
+      "mean": 0.653704989445474,
+      "std": 0.10269344706365617,
+      "min": 0.5141364647981183,
+      "max": 0.8362797619554315
+    }
+  }
+}

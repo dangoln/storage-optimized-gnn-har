@@ -1,0 +1,14 @@
+{
+  "experiment_name": "dann_sage_p12_dualview",
+  "target_dataset": "MotionSense",
+  "accuracy": 0.7730696798493408,
+  "f1_macro": 0.7677241478360809,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 291.85134959220886,
+  "gsp": 996900,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.40913963317871094,
+  "srr": 0.0
+}

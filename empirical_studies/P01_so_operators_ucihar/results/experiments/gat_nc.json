@@ -1,0 +1,98 @@
+{
+  "experiment_name": "GAT-NC",
+  "model_type": "gat",
+  "graph_type": "nc",
+  "config": {
+    "data_path": "/content/drive/My Drive/HAR-Datasets/UCI-HAR/",
+    "batch_size": 16,
+    "val_split": 0.2,
+    "knn_neighbors": 5,
+    "graph_type": "nc",
+    "feature_window_size": 5,
+    "red_drop_ratio": 0.3,
+    "nc_ratio": 0.5,
+    "gs_ratio": 0.7,
+    "aw_variance_threshold": 0.1,
+    "epochs": 30,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "log_interval": 5,
+    "patience": 10,
+    "hidden_channels": 128,
+    "device": "cuda",
+    "seed": 42
+  },
+  "final_results": {
+    "test_accuracy": 0.8534102477095351,
+    "test_f1_macro": 0.850080560499176,
+    "gsp": 1940736,
+    "total_nodes": 376384,
+    "model_size_mb": 0.4971933364868164,
+    "data_size_mb": 120.11298370361328,
+    "total_deployment_mb": 120.6101770401001,
+    "inference_memory_mb": 24.59765625,
+    "srr": 0.6308713420194028,
+    "tsc": 0.5383920682656254,
+    "edge_reduction_pct": 63.08713420194027,
+    "data_reduction_pct": 54.01130320444412
+  },
+  "per_class_accuracy": [
+    0.907258064516129,
+    0.8195329087048833,
+    0.7761904761904762,
+    0.7556008146639511,
+    0.8740601503759399,
+    0.962756052141527
+  ],
+  "confusion_matrix": [
+    [
+      450,
+      3,
+      43,
+      0,
+      0,
+      0
+    ],
+    [
+      40,
+      386,
+      45,
+      0,
+      0,
+      0
+    ],
+    [
+      78,
+      16,
+      326,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      371,
+      114,
+      0
+    ],
+    [
+      5,
+      3,
+      0,
+      59,
+      465,
+      0
+    ],
+    [
+      0,
+      19,
+      1,
+      0,
+      0,
+      517
+    ]
+  ],
+  "training_time_seconds": 65.23845720291138
+}

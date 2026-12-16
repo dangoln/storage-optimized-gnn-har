@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sensor_graph_gcn",
+  "target_dataset": "KuHar",
+  "accuracy": 0.5972222222222222,
+  "f1_macro": 0.5267217254794895,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 202.42808985710144,
+  "gsp": 1061880,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.1864471435546875,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

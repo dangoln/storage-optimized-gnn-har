@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sage_cfgC",
+  "target_dataset": "RealWorld-Thigh",
+  "accuracy": 0.6045548654244306,
+  "f1_macro": 0.6054001611343093,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 297.78184700012207,
+  "gsp": 793500,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 2.3119583129882812,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

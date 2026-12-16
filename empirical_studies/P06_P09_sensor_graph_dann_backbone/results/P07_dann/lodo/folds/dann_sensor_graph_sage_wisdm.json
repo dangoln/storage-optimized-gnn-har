@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sensor_graph_sage",
+  "target_dataset": "WISDM",
+  "accuracy": 0.6916282642089093,
+  "f1_macro": 0.4868059227823151,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 195.2951900959015,
+  "gsp": 841200,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.2184314727783203,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

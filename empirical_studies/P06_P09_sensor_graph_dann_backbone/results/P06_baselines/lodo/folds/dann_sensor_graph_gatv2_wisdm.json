@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sensor_graph_gatv2",
+  "target_dataset": "WISDM",
+  "accuracy": 0.67357910906298,
+  "f1_macro": 0.4817111634742742,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 267.10107254981995,
+  "gsp": 841200,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.22167205810546875,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

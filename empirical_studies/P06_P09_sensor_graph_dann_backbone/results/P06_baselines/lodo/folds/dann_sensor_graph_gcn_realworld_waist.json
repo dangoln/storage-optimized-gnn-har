@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sensor_graph_gcn",
+  "target_dataset": "RealWorld-Waist",
+  "accuracy": 0.654320987654321,
+  "f1_macro": 0.6554326183255657,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 300.70171213150024,
+  "gsp": 793680,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.1864471435546875,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

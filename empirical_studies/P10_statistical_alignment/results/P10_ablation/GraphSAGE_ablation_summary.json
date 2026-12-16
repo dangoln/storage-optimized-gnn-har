@@ -1,0 +1,53 @@
+{
+  "experiment": "P10_Ablation",
+  "gnn_variant": "GraphSAGE",
+  "timestamp": "2026-05-21T20:26:46.829987",
+  "results": {
+    "full": {
+      "accuracy_mean": NaN,
+      "f1_macro_mean": NaN,
+      "accuracy_per_target": {}
+    },
+    "no_dsbn": {
+      "accuracy_mean": NaN,
+      "f1_macro_mean": NaN,
+      "accuracy_per_target": {}
+    },
+    "no_edges": {
+      "accuracy_mean": NaN,
+      "f1_macro_mean": NaN,
+      "accuracy_per_target": {}
+    },
+    "no_coral": {
+      "accuracy_mean": NaN,
+      "f1_macro_mean": NaN,
+      "accuracy_per_target": {}
+    },
+    "no_mmd": {
+      "accuracy_mean": NaN,
+      "f1_macro_mean": NaN,
+      "accuracy_per_target": {}
+    },
+    "no_weight": {
+      "accuracy_mean": NaN,
+      "f1_macro_mean": NaN,
+      "accuracy_per_target": {}
+    },
+    "no_align": {
+      "accuracy_mean": NaN,
+      "f1_macro_mean": NaN,
+      "accuracy_per_target": {}
+    },
+    "time_only": {
+      "accuracy_mean": NaN,
+      "f1_macro_mean": NaN,
+      "accuracy_per_target": {}
+    },
+    "freq_only": {
+      "accuracy_mean": NaN,
+      "f1_macro_mean": NaN,
+      "accuracy_per_target": {}
+    }
+  },
+  "total_time_seconds": 0.08622574806213379
+}

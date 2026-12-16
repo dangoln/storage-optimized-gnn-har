@@ -1,0 +1,60 @@
+{
+  "experiment_name": "gat_baseline_freq",
+  "target_dataset": "UCI",
+  "accuracy": 0.6434782608695652,
+  "f1_macro": 0.6265070731868664,
+  "per_class_accuracy": [
+    0.572463768115942,
+    0.6666666666666666,
+    0.32608695652173914,
+    0.9782608695652174,
+    0.6739130434782609
+  ],
+  "confusion_matrix": [
+    [
+      79,
+      59,
+      0,
+      0,
+      0
+    ],
+    [
+      46,
+      92,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      45,
+      20,
+      73
+    ],
+    [
+      0,
+      0,
+      1,
+      135,
+      2
+    ],
+    [
+      0,
+      0,
+      3,
+      42,
+      93
+    ]
+  ],
+  "training_time_seconds": 1699.0128509998322,
+  "gsp": 14365824,
+  "total_nodes": 2062080,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.5099725723266602,
+  "data_size_mb": 785.572265625,
+  "total_deployment_mb": 786.0822381973267,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

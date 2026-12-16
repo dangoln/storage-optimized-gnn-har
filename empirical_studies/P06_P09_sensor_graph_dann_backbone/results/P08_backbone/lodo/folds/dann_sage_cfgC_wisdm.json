@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sage_cfgC",
+  "target_dataset": "WISDM",
+  "accuracy": 0.6724270353302612,
+  "f1_macro": 0.48248242431425625,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 336.7003915309906,
+  "gsp": 841200,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 2.3119583129882812,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

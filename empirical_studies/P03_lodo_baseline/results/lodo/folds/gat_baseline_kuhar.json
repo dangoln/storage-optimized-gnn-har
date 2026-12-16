@@ -1,0 +1,74 @@
+{
+  "experiment_name": "gat_baseline",
+  "target_dataset": "KuHar",
+  "accuracy": 0.5,
+  "f1_macro": 0.39336379866487947,
+  "per_class_accuracy": [
+    0.8333333333333334,
+    0.041666666666666664,
+    0.9583333333333334,
+    0.16666666666666666,
+    0.0,
+    1.0
+  ],
+  "confusion_matrix": [
+    [
+      20,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      23,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      23,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      11,
+      4,
+      3,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      24
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      24
+    ]
+  ],
+  "training_time_seconds": 1568.8900291919708,
+  "gsp": 14795528,
+  "total_nodes": 2123760,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.46602725982666016,
+  "data_size_mb": 566.02490234375,
+  "total_deployment_mb": 566.4909296035767,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

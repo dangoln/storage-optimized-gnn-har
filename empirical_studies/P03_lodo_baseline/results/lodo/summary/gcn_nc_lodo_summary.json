@@ -1,0 +1,35 @@
+{
+  "experiment_name": "gcn_nc",
+  "n_targets": 6,
+  "targets": [
+    "KuHar",
+    "MotionSense",
+    "RealWorld-Thigh",
+    "RealWorld-Waist",
+    "UCI",
+    "WISDM"
+  ],
+  "accuracy_mean": 0.6244573775377811,
+  "accuracy_std": 0.06910486366099187,
+  "accuracy_per_target": {
+    "KuHar": 0.5486111111111112,
+    "MotionSense": 0.7391713747645952,
+    "RealWorld-Thigh": 0.5917874396135265,
+    "RealWorld-Waist": 0.5717592592592593,
+    "UCI": 0.6521739130434783,
+    "WISDM": 0.6432411674347158
+  },
+  "f1_macro_mean": 0.5628897070346398,
+  "f1_macro_std": 0.10360895379563477,
+  "f1_per_target": {
+    "KuHar": 0.45530181904156747,
+    "MotionSense": 0.7317063711551851,
+    "RealWorld-Thigh": 0.5525435839999417,
+    "RealWorld-Waist": 0.5648573466922115,
+    "UCI": 0.6142217668077115,
+    "WISDM": 0.4587073545112222
+  },
+  "total_time_seconds": 8778.285617351532,
+  "srr": 0.5849362726358938,
+  "gsp": 6141087
+}

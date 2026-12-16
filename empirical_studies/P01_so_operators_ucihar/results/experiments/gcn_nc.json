@@ -1,0 +1,98 @@
+{
+  "experiment_name": "GCN-NC",
+  "model_type": "gcn",
+  "graph_type": "nc",
+  "config": {
+    "data_path": "/content/drive/My Drive/HAR-Datasets/UCI-HAR/",
+    "batch_size": 16,
+    "val_split": 0.2,
+    "knn_neighbors": 5,
+    "graph_type": "nc",
+    "feature_window_size": 5,
+    "red_drop_ratio": 0.3,
+    "nc_ratio": 0.5,
+    "gs_ratio": 0.7,
+    "aw_variance_threshold": 0.1,
+    "epochs": 30,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "log_interval": 5,
+    "patience": 10,
+    "hidden_channels": 128,
+    "device": "cuda",
+    "seed": 42
+  },
+  "final_results": {
+    "test_accuracy": 0.8839497794367153,
+    "test_f1_macro": 0.8833617596213923,
+    "gsp": 1940736,
+    "total_nodes": 376384,
+    "model_size_mb": 0.10033893585205078,
+    "data_size_mb": 120.11298370361328,
+    "total_deployment_mb": 120.21332263946533,
+    "inference_memory_mb": 16.423828125,
+    "srr": 0.6308713420194028,
+    "tsc": 0.5576585836309956,
+    "edge_reduction_pct": 63.08713420194027,
+    "data_reduction_pct": 54.01130320444412
+  },
+  "per_class_accuracy": [
+    0.9415322580645161,
+    0.9256900212314225,
+    0.9333333333333333,
+    0.7209775967413442,
+    0.8383458646616542,
+    0.9497206703910615
+  ],
+  "confusion_matrix": [
+    [
+      467,
+      2,
+      27,
+      0,
+      0,
+      0
+    ],
+    [
+      14,
+      436,
+      21,
+      0,
+      0,
+      0
+    ],
+    [
+      21,
+      7,
+      392,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      23,
+      0,
+      354,
+      114,
+      0
+    ],
+    [
+      1,
+      17,
+      0,
+      68,
+      446,
+      0
+    ],
+    [
+      0,
+      27,
+      0,
+      0,
+      0,
+      510
+    ]
+  ],
+  "training_time_seconds": 50.09369111061096
+}

@@ -1,0 +1,56 @@
+{
+  "phase": "P18b_feature_alignment_vs_source_only",
+  "base_label": "source-only",
+  "da_label": "coral",
+  "folds": [
+    "KuHar",
+    "MotionSense",
+    "RealWorld-Thigh",
+    "RealWorld-Waist",
+    "UCI",
+    "WISDM"
+  ],
+  "base": {
+    "best_w": 0.6,
+    "mean_acc": 0.7641347761833055,
+    "per_fold": {
+      "KuHar": 0.6319444444444444,
+      "MotionSense": 0.8483992467043314,
+      "RealWorld-Thigh": 0.7439613526570048,
+      "RealWorld-Waist": 0.7727623456790124,
+      "UCI": 0.8623188405797102,
+      "WISDM": 0.7254224270353302
+    }
+  },
+  "da": {
+    "best_w": 0.6,
+    "mean_acc": 0.7618768560384349,
+    "per_fold": {
+      "KuHar": 0.6388888888888888,
+      "MotionSense": 0.8549905838041432,
+      "RealWorld-Thigh": 0.7484472049689441,
+      "RealWorld-Waist": 0.7584876543209876,
+      "UCI": 0.8753623188405797,
+      "WISDM": 0.695084485407066
+    }
+  },
+  "delta_pp": {
+    "KuHar": 0.694444444444442,
+    "MotionSense": 0.6591337099811745,
+    "RealWorld-Thigh": 0.448585231193932,
+    "RealWorld-Waist": -1.4274691358024727,
+    "UCI": 1.304347826086949,
+    "WISDM": -3.03379416282642
+  },
+  "mean_delta_pp": -0.22579201448705843,
+  "gate": {
+    "keep_mean_pp": 1.0,
+    "collapse_pp": -2.0,
+    "worst_fold": "WISDM",
+    "worst_delta_pp": -3.03379416282642,
+    "keep": false
+  },
+  "reference": {
+    "P17_source_only": 0.7688
+  }
+}

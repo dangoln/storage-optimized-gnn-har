@@ -1,0 +1,35 @@
+{
+  "experiment_name": "dann_sage_p13_aug_warp",
+  "n_targets": 6,
+  "targets": [
+    "KuHar",
+    "MotionSense",
+    "RealWorld-Thigh",
+    "RealWorld-Waist",
+    "UCI",
+    "WISDM"
+  ],
+  "accuracy_mean": 0.6986407560881681,
+  "accuracy_std": 0.06278884933155136,
+  "accuracy_per_target": {
+    "KuHar": 0.6111111111111112,
+    "MotionSense": 0.763653483992467,
+    "RealWorld-Thigh": 0.6818495514147688,
+    "RealWorld-Waist": 0.6558641975308642,
+    "UCI": 0.7739130434782608,
+    "WISDM": 0.7054531490015361
+  },
+  "f1_macro_mean": 0.6424317164721981,
+  "f1_macro_std": 0.11342660472625381,
+  "f1_per_target": {
+    "KuHar": 0.5234724492106922,
+    "MotionSense": 0.7627524605851884,
+    "RealWorld-Thigh": 0.6672600717421946,
+    "RealWorld-Waist": 0.659296577534186,
+    "UCI": 0.7510424897775874,
+    "WISDM": 0.49076624998333956
+  },
+  "total_time_seconds": 3808.410822868347,
+  "srr": 0.0,
+  "gsp": 3185640
+}

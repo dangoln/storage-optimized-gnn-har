@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_cnn_only",
+  "target_dataset": "RealWorld-Thigh",
+  "accuracy": 0.6545893719806763,
+  "f1_macro": 0.6463073423872775,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 133.89275360107422,
+  "gsp": 793500,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.24368762969970703,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

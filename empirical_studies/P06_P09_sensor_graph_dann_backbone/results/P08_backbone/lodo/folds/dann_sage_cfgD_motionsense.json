@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sage_cfgD",
+  "target_dataset": "MotionSense",
+  "accuracy": 0.7184557438794726,
+  "f1_macro": 0.7154424805617663,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 178.2674114704132,
+  "gsp": 996900,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.9183826446533203,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

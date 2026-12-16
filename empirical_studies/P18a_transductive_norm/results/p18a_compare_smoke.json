@@ -1,0 +1,34 @@
+{
+  "phase": "P18a_transductive_norm_vs_DGnorm",
+  "folds": [
+    "WISDM"
+  ],
+  "dg_norm": {
+    "best_w": 0.3,
+    "mean_acc": 0.7273425499231951,
+    "per_fold": {
+      "WISDM": 0.7273425499231951
+    }
+  },
+  "transductive": {
+    "best_w": 0.5,
+    "mean_acc": 0.7530721966205837,
+    "per_fold": {
+      "WISDM": 0.7530721966205837
+    }
+  },
+  "delta_pp": {
+    "WISDM": 2.572964669738853
+  },
+  "mean_delta_pp": 2.572964669738853,
+  "gate": {
+    "keep_mean_pp": 1.0,
+    "collapse_pp": -2.0,
+    "worst_fold": "WISDM",
+    "worst_delta_pp": 2.572964669738853,
+    "keep": true
+  },
+  "reference": {
+    "P16a_DG_fusion": 0.7632
+  }
+}

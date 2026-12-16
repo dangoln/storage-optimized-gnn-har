@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sensor_graph_gatv2",
+  "target_dataset": "RealWorld-Thigh",
+  "accuracy": 0.6038647342995169,
+  "f1_macro": 0.6045554196148738,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 183.60296535491943,
+  "gsp": 793500,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.22167205810546875,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

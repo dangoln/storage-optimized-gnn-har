@@ -1,0 +1,237 @@
+{
+  "phase": "P21b_blend_sweep",
+  "aggregate": {
+    "base": {
+      "n_seeds": 5,
+      "seeds": [
+        1,
+        2,
+        3,
+        5,
+        42
+      ],
+      "mean": 0.7667707996228323,
+      "std": 0.013646392210900601,
+      "mean_fixed_w0.6": 0.7664771288570525,
+      "std_fixed_w0.6": 0.01407583226025778,
+      "best_w_per_seed": [
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        0.6
+      ],
+      "gnn_only_mean": 0.7204979439904711,
+      "gnn_only_std": 0.007927014620692384,
+      "fold_mean": {
+        "KuHar": 0.6611111111111111,
+        "MotionSense": 0.8493408662900188,
+        "RealWorld-Thigh": 0.7485162180814354,
+        "RealWorld-Waist": 0.7474537037037037,
+        "UCI": 0.8608695652173914,
+        "WISDM": 0.7333333333333334
+      },
+      "fold_mean_fixed_w0.6": {
+        "KuHar": 0.6555555555555556,
+        "MotionSense": 0.8487758945386064,
+        "RealWorld-Thigh": 0.7456176673567978,
+        "RealWorld-Waist": 0.7486111111111111,
+        "UCI": 0.8628985507246376,
+        "WISDM": 0.7374039938556068
+      },
+      "gnn_fold_mean": {
+        "KuHar": 0.6208333333333333,
+        "MotionSense": 0.7900188323917138,
+        "RealWorld-Thigh": 0.7020013802622498,
+        "RealWorld-Waist": 0.7043209876543208,
+        "UCI": 0.7901449275362319,
+        "WISDM": 0.715668202764977
+      }
+    },
+    "pearson_topk9_a0.5": {
+      "n_seeds": 5,
+      "seeds": [
+        1,
+        2,
+        3,
+        5,
+        42
+      ],
+      "mean": 0.7795648960781286,
+      "std": 0.002110188139110037,
+      "mean_fixed_w0.6": 0.7795648960781286,
+      "std_fixed_w0.6": 0.002110188139110037,
+      "best_w_per_seed": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6
+      ],
+      "gnn_only_mean": 0.7440753715549675,
+      "gnn_only_std": 0.011995176577136439,
+      "fold_mean": {
+        "KuHar": 0.6749999999999999,
+        "MotionSense": 0.8706214689265537,
+        "RealWorld-Thigh": 0.7493443754313319,
+        "RealWorld-Waist": 0.764891975308642,
+        "UCI": 0.8637681159420291,
+        "WISDM": 0.753763440860215
+      },
+      "fold_mean_fixed_w0.6": {
+        "KuHar": 0.6749999999999999,
+        "MotionSense": 0.8706214689265537,
+        "RealWorld-Thigh": 0.7493443754313319,
+        "RealWorld-Waist": 0.764891975308642,
+        "UCI": 0.8637681159420291,
+        "WISDM": 0.753763440860215
+      },
+      "gnn_fold_mean": {
+        "KuHar": 0.6458333333333333,
+        "MotionSense": 0.8218455743879473,
+        "RealWorld-Thigh": 0.7135265700483092,
+        "RealWorld-Waist": 0.7199074074074073,
+        "UCI": 0.8324637681159419,
+        "WISDM": 0.7308755760368664
+      }
+    },
+    "pearson_topk9_a0.6": {
+      "n_seeds": 5,
+      "seeds": [
+        1,
+        2,
+        3,
+        5,
+        42
+      ],
+      "mean": 0.7701867709456711,
+      "std": 0.006167792061284086,
+      "mean_fixed_w0.6": 0.7701867709456711,
+      "std_fixed_w0.6": 0.006167792061284086,
+      "best_w_per_seed": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6
+      ],
+      "gnn_only_mean": 0.7255373323198888,
+      "gnn_only_std": 0.005971041769003529,
+      "fold_mean": {
+        "KuHar": 0.6722222222222222,
+        "MotionSense": 0.8542372881355933,
+        "RealWorld-Thigh": 0.7335403726708075,
+        "RealWorld-Waist": 0.753780864197531,
+        "UCI": 0.8492753623188406,
+        "WISDM": 0.7580645161290323
+      },
+      "fold_mean_fixed_w0.6": {
+        "KuHar": 0.6722222222222222,
+        "MotionSense": 0.8542372881355933,
+        "RealWorld-Thigh": 0.7335403726708075,
+        "RealWorld-Waist": 0.753780864197531,
+        "UCI": 0.8492753623188406,
+        "WISDM": 0.7580645161290323
+      },
+      "gnn_fold_mean": {
+        "KuHar": 0.6333333333333332,
+        "MotionSense": 0.8060263653483993,
+        "RealWorld-Thigh": 0.675776397515528,
+        "RealWorld-Waist": 0.704783950617284,
+        "UCI": 0.7953623188405798,
+        "WISDM": 0.737941628264209
+      }
+    },
+    "pearson_topk9_a1.0": {
+      "n_seeds": 3,
+      "seeds": [
+        1,
+        2,
+        42
+      ],
+      "mean": 0.7698055114968027,
+      "std": 0.004093719596601219,
+      "mean_fixed_w0.6": 0.7698055114968027,
+      "std_fixed_w0.6": 0.004093719596601219,
+      "best_w_per_seed": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "gnn_only_mean": 0.7142211577663863,
+      "gnn_only_std": 0.0016984754615153562,
+      "fold_mean": {
+        "KuHar": 0.6574074074074073,
+        "MotionSense": 0.8559322033898304,
+        "RealWorld-Thigh": 0.7359098228663447,
+        "RealWorld-Waist": 0.775977366255144,
+        "UCI": 0.8434782608695652,
+        "WISDM": 0.7501280081925245
+      },
+      "fold_mean_fixed_w0.6": {
+        "KuHar": 0.6574074074074073,
+        "MotionSense": 0.8559322033898304,
+        "RealWorld-Thigh": 0.7359098228663447,
+        "RealWorld-Waist": 0.775977366255144,
+        "UCI": 0.8434782608695652,
+        "WISDM": 0.7501280081925245
+      },
+      "gnn_fold_mean": {
+        "KuHar": 0.5972222222222222,
+        "MotionSense": 0.7931575643440051,
+        "RealWorld-Thigh": 0.6756383712905452,
+        "RealWorld-Waist": 0.7366255144032922,
+        "UCI": 0.7570048309178744,
+        "WISDM": 0.7256784434203789
+      }
+    }
+  },
+  "decision": {
+    "pearson_topk9_a0.6": {
+      "R1_beats_locked_on_source_val": false,
+      "src_val_new": 0.8217691853438667,
+      "src_val_locked": 0.8222876094549276,
+      "R2_delta_mean_pp": -0.9378125132457504,
+      "R2_pass": false,
+      "R3_worst_fold_delta_pp": -1.6384180790960379,
+      "R3_pass": false,
+      "ADOPT": false
+    }
+  },
+  "wilcoxon": {
+    "pearson_topk9_a0.6": {
+      "vs_P21_locked_fused": {
+        "n": 6,
+        "W": 2.0,
+        "W_plus": 2.0,
+        "W_minus": 19.0,
+        "p_two_sided_exact": 0.09375
+      },
+      "vs_P21_locked_gnn_only": {
+        "n": 6,
+        "W": 1.0,
+        "W_plus": 1.0,
+        "W_minus": 20.0,
+        "p_two_sided_exact": 0.0625
+      },
+      "vs_base_fused": {
+        "n": 6,
+        "W": 9.0,
+        "W_plus": 12.0,
+        "W_minus": 9.0,
+        "p_two_sided_exact": 0.84375
+      },
+      "vs_base_gnn_only": {
+        "n": 6,
+        "W": 6.0,
+        "W_plus": 15.0,
+        "W_minus": 6.0,
+        "p_two_sided_exact": 0.4375
+      }
+    }
+  },
+  "locked_sanity": {
+    "mean": 0.7795648960781286,
+    "std": 0.002110188139110037
+  }
+}

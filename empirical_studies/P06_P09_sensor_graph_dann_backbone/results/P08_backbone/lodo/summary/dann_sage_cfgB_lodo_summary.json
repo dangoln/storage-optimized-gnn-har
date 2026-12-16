@@ -1,0 +1,35 @@
+{
+  "experiment_name": "dann_sage_cfgB",
+  "n_targets": 6,
+  "targets": [
+    "KuHar",
+    "MotionSense",
+    "RealWorld-Thigh",
+    "RealWorld-Waist",
+    "UCI",
+    "WISDM"
+  ],
+  "accuracy_mean": 0.6593301528490978,
+  "accuracy_std": 0.055482238420053516,
+  "accuracy_per_target": {
+    "KuHar": 0.5694444444444444,
+    "MotionSense": 0.7128060263653484,
+    "RealWorld-Thigh": 0.6169772256728778,
+    "RealWorld-Waist": 0.7002314814814815,
+    "UCI": 0.6898550724637681,
+    "WISDM": 0.6666666666666666
+  },
+  "f1_macro_mean": 0.6007461230014484,
+  "f1_macro_std": 0.11448764636333963,
+  "f1_per_target": {
+    "KuHar": 0.4545454545454546,
+    "MotionSense": 0.7158893978498148,
+    "RealWorld-Thigh": 0.5879974458088516,
+    "RealWorld-Waist": 0.7104735259358188,
+    "UCI": 0.6586949006386646,
+    "WISDM": 0.4768760132300856
+  },
+  "total_time_seconds": 1875.0701882839203,
+  "srr": 0.0,
+  "gsp": 1061880
+}

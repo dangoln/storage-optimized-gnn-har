@@ -1,0 +1,14 @@
+{
+  "experiment_name": "dann_sage_p13_aug_strong",
+  "target_dataset": "RealWorld-Thigh",
+  "accuracy": 0.6639061421670117,
+  "f1_macro": 0.6453694684996935,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 1947.9851500988007,
+  "gsp": 3174000,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.2184314727783203,
+  "srr": 0.0
+}

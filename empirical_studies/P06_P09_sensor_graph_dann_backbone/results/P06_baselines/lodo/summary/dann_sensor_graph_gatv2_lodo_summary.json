@@ -1,0 +1,35 @@
+{
+  "experiment_name": "dann_sensor_graph_gatv2",
+  "n_targets": 6,
+  "targets": [
+    "KuHar",
+    "MotionSense",
+    "RealWorld-Thigh",
+    "RealWorld-Waist",
+    "UCI",
+    "WISDM"
+  ],
+  "accuracy_mean": 0.6460225498647093,
+  "accuracy_std": 0.04085929197375699,
+  "accuracy_per_target": {
+    "KuHar": 0.6041666666666666,
+    "MotionSense": 0.6902071563088512,
+    "RealWorld-Thigh": 0.6038647342995169,
+    "RealWorld-Waist": 0.6840277777777778,
+    "UCI": 0.6202898550724638,
+    "WISDM": 0.67357910906298
+  },
+  "f1_macro_mean": 0.6016402247353524,
+  "f1_macro_std": 0.0891185365002116,
+  "f1_per_target": {
+    "KuHar": 0.5189113644617157,
+    "MotionSense": 0.700442027866434,
+    "RealWorld-Thigh": 0.6045554196148738,
+    "RealWorld-Waist": 0.6946471061779039,
+    "UCI": 0.6095742668169126,
+    "WISDM": 0.4817111634742742
+  },
+  "total_time_seconds": 1822.112057685852,
+  "srr": 0.0,
+  "gsp": 1061880
+}

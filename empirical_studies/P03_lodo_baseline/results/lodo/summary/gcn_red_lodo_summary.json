@@ -1,0 +1,20 @@
+{
+  "experiment_name": "gcn_red",
+  "n_targets": 1,
+  "targets": [
+    "WISDM"
+  ],
+  "accuracy_mean": 0.6612903225806451,
+  "accuracy_std": 0.0,
+  "accuracy_per_target": {
+    "WISDM": 0.6612903225806451
+  },
+  "f1_macro_mean": 0.4694279436129382,
+  "f1_macro_std": 0.0,
+  "f1_per_target": {
+    "WISDM": 0.4694279436129382
+  },
+  "total_time_seconds": 1006.3459510803223,
+  "srr": 0.3014354066985646,
+  "gsp": 8187680
+}

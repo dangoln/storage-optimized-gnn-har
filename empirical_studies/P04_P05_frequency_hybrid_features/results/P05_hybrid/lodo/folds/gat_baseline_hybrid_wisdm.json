@@ -1,0 +1,74 @@
+{
+  "experiment_name": "gat_baseline_hybrid",
+  "target_dataset": "WISDM",
+  "accuracy": 0.7676651305683564,
+  "f1_macro": 0.5277138693337289,
+  "per_class_accuracy": [
+    0.6605222734254992,
+    0.6113671274961597,
+    0.8218125960061444,
+    0.0,
+    0.0,
+    0.9769585253456221
+  ],
+  "confusion_matrix": [
+    [
+      430,
+      209,
+      2,
+      9,
+      1,
+      0
+    ],
+    [
+      243,
+      398,
+      3,
+      6,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      535,
+      14,
+      101,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      2,
+      6,
+      6,
+      636
+    ]
+  ],
+  "training_time_seconds": 2340.604384660721,
+  "gsp": 11720720,
+  "total_nodes": 1682400,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.5714960098266602,
+  "data_size_mb": 910.478515625,
+  "total_deployment_mb": 911.0500116348267,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

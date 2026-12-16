@@ -1,0 +1,580 @@
+{
+  "leakage": {
+    "check": "leakage",
+    "rows": [
+      {
+        "target": "KuHar",
+        "n_target_test_users": 15,
+        "target_in_source_pool": 0,
+        "audit_a_status": "OK",
+        "audit_b_status": "OK"
+      },
+      {
+        "target": "MotionSense",
+        "n_target_test_users": 5,
+        "target_in_source_pool": 0,
+        "audit_a_status": "OK",
+        "audit_b_status": "OK"
+      },
+      {
+        "target": "RealWorld-Thigh",
+        "n_target_test_users": 3,
+        "target_in_source_pool": 0,
+        "audit_a_status": "OK",
+        "audit_b_status": "OK"
+      },
+      {
+        "target": "RealWorld-Waist",
+        "n_target_test_users": 3,
+        "target_in_source_pool": 0,
+        "audit_a_status": "OK",
+        "audit_b_status": "OK"
+      },
+      {
+        "target": "UCI",
+        "n_target_test_users": 6,
+        "target_in_source_pool": 0,
+        "audit_a_status": "OK",
+        "audit_b_status": "OK"
+      },
+      {
+        "target": "WISDM",
+        "n_target_test_users": 11,
+        "target_in_source_pool": 0,
+        "audit_a_status": "OK",
+        "audit_b_status": "OK"
+      }
+    ],
+    "n_leaks": 0
+  },
+  "reload": {
+    "check": "reload",
+    "n_total": 60,
+    "n_mismatch": 9,
+    "rows": [
+      {
+        "experiment": "gcn_baseline",
+        "target": "KuHar",
+        "status": "OK",
+        "logged_acc": 0.5,
+        "reloaded_acc": 0.5,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_baseline",
+        "target": "KuHar",
+        "status": "OK",
+        "logged_acc": 0.5,
+        "reloaded_acc": 0.5,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_red",
+        "target": "KuHar",
+        "status": "MISMATCH",
+        "logged_acc": 0.5694444444444444,
+        "reloaded_acc": 0.5763888888888888,
+        "delta": 0.00694444444444442
+      },
+      {
+        "experiment": "gat_red",
+        "target": "KuHar",
+        "status": "OK",
+        "logged_acc": 0.4861111111111111,
+        "reloaded_acc": 0.4861111111111111,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_aw",
+        "target": "KuHar",
+        "status": "OK",
+        "logged_acc": 0.5069444444444444,
+        "reloaded_acc": 0.5069444444444444,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_aw",
+        "target": "KuHar",
+        "status": "OK",
+        "logged_acc": 0.4861111111111111,
+        "reloaded_acc": 0.4861111111111111,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_gs",
+        "target": "KuHar",
+        "status": "OK",
+        "logged_acc": 0.5555555555555556,
+        "reloaded_acc": 0.5555555555555556,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_gs",
+        "target": "KuHar",
+        "status": "OK",
+        "logged_acc": 0.4930555555555556,
+        "reloaded_acc": 0.4930555555555556,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_nc",
+        "target": "KuHar",
+        "status": "OK",
+        "logged_acc": 0.5486111111111112,
+        "reloaded_acc": 0.5486111111111112,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_nc",
+        "target": "KuHar",
+        "status": "OK",
+        "logged_acc": 0.4861111111111111,
+        "reloaded_acc": 0.4861111111111111,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_baseline",
+        "target": "MotionSense",
+        "status": "OK",
+        "logged_acc": 0.684557438794727,
+        "reloaded_acc": 0.684557438794727,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_baseline",
+        "target": "MotionSense",
+        "status": "OK",
+        "logged_acc": 0.736346516007533,
+        "reloaded_acc": 0.736346516007533,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_red",
+        "target": "MotionSense",
+        "status": "OK",
+        "logged_acc": 0.6986817325800376,
+        "reloaded_acc": 0.6986817325800376,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_red",
+        "target": "MotionSense",
+        "status": "MISMATCH",
+        "logged_acc": 0.6271186440677966,
+        "reloaded_acc": 0.6308851224105462,
+        "delta": 0.0037664783427495685
+      },
+      {
+        "experiment": "gcn_aw",
+        "target": "MotionSense",
+        "status": "OK",
+        "logged_acc": 0.652542372881356,
+        "reloaded_acc": 0.652542372881356,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_aw",
+        "target": "MotionSense",
+        "status": "OK",
+        "logged_acc": 0.7099811676082862,
+        "reloaded_acc": 0.7099811676082862,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_gs",
+        "target": "MotionSense",
+        "status": "OK",
+        "logged_acc": 0.6431261770244822,
+        "reloaded_acc": 0.6431261770244822,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_gs",
+        "target": "MotionSense",
+        "status": "OK",
+        "logged_acc": 0.7645951035781544,
+        "reloaded_acc": 0.7645951035781544,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_nc",
+        "target": "MotionSense",
+        "status": "OK",
+        "logged_acc": 0.7391713747645952,
+        "reloaded_acc": 0.7391713747645952,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_nc",
+        "target": "MotionSense",
+        "status": "OK",
+        "logged_acc": 0.6760828625235404,
+        "reloaded_acc": 0.6760828625235404,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_baseline",
+        "target": "RealWorld-Thigh",
+        "status": "OK",
+        "logged_acc": 0.6432022084195997,
+        "reloaded_acc": 0.6432022084195997,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_baseline",
+        "target": "RealWorld-Thigh",
+        "status": "OK",
+        "logged_acc": 0.6131815044858523,
+        "reloaded_acc": 0.6131815044858523,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_red",
+        "target": "RealWorld-Thigh",
+        "status": "MISMATCH",
+        "logged_acc": 0.520703933747412,
+        "reloaded_acc": 0.5220841959972394,
+        "delta": 0.0013802622498274575
+      },
+      {
+        "experiment": "gat_red",
+        "target": "RealWorld-Thigh",
+        "status": "OK",
+        "logged_acc": 0.6093857832988268,
+        "reloaded_acc": 0.6093857832988268,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_aw",
+        "target": "RealWorld-Thigh",
+        "status": "OK",
+        "logged_acc": 0.5942028985507246,
+        "reloaded_acc": 0.5942028985507246,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_aw",
+        "target": "RealWorld-Thigh",
+        "status": "OK",
+        "logged_acc": 0.564872325741891,
+        "reloaded_acc": 0.564872325741891,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_gs",
+        "target": "RealWorld-Thigh",
+        "status": "OK",
+        "logged_acc": 0.5555555555555556,
+        "reloaded_acc": 0.5555555555555556,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_gs",
+        "target": "RealWorld-Thigh",
+        "status": "OK",
+        "logged_acc": 0.5614216701173222,
+        "reloaded_acc": 0.5614216701173222,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_nc",
+        "target": "RealWorld-Thigh",
+        "status": "OK",
+        "logged_acc": 0.5917874396135265,
+        "reloaded_acc": 0.5917874396135265,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_nc",
+        "target": "RealWorld-Thigh",
+        "status": "OK",
+        "logged_acc": 0.5534851621808143,
+        "reloaded_acc": 0.5534851621808143,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_baseline",
+        "target": "RealWorld-Waist",
+        "status": "OK",
+        "logged_acc": 0.5570987654320988,
+        "reloaded_acc": 0.5570987654320988,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_baseline",
+        "target": "RealWorld-Waist",
+        "status": "OK",
+        "logged_acc": 0.4880401234567901,
+        "reloaded_acc": 0.4880401234567901,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_red",
+        "target": "RealWorld-Waist",
+        "status": "MISMATCH",
+        "logged_acc": 0.6388888888888888,
+        "reloaded_acc": 0.6377314814814815,
+        "delta": 0.0011574074074073293
+      },
+      {
+        "experiment": "gat_red",
+        "target": "RealWorld-Waist",
+        "status": "MISMATCH",
+        "logged_acc": 0.5246913580246914,
+        "reloaded_acc": 0.5235339506172839,
+        "delta": 0.0011574074074074403
+      },
+      {
+        "experiment": "gcn_aw",
+        "target": "RealWorld-Waist",
+        "status": "OK",
+        "logged_acc": 0.5636574074074074,
+        "reloaded_acc": 0.5636574074074074,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_aw",
+        "target": "RealWorld-Waist",
+        "status": "OK",
+        "logged_acc": 0.5528549382716049,
+        "reloaded_acc": 0.5528549382716049,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_gs",
+        "target": "RealWorld-Waist",
+        "status": "OK",
+        "logged_acc": 0.5868055555555556,
+        "reloaded_acc": 0.5868055555555556,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_gs",
+        "target": "RealWorld-Waist",
+        "status": "OK",
+        "logged_acc": 0.49074074074074076,
+        "reloaded_acc": 0.49074074074074076,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_nc",
+        "target": "RealWorld-Waist",
+        "status": "OK",
+        "logged_acc": 0.5717592592592593,
+        "reloaded_acc": 0.5717592592592593,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_nc",
+        "target": "RealWorld-Waist",
+        "status": "OK",
+        "logged_acc": 0.5069444444444444,
+        "reloaded_acc": 0.5069444444444444,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_baseline",
+        "target": "UCI",
+        "status": "OK",
+        "logged_acc": 0.5608695652173913,
+        "reloaded_acc": 0.5608695652173913,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_baseline",
+        "target": "UCI",
+        "status": "OK",
+        "logged_acc": 0.5855072463768116,
+        "reloaded_acc": 0.5855072463768116,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_red",
+        "target": "UCI",
+        "status": "MISMATCH",
+        "logged_acc": 0.6072463768115942,
+        "reloaded_acc": 0.6130434782608696,
+        "delta": 0.005797101449275366
+      },
+      {
+        "experiment": "gat_red",
+        "target": "UCI",
+        "status": "MISMATCH",
+        "logged_acc": 0.5144927536231884,
+        "reloaded_acc": 0.5130434782608696,
+        "delta": 0.0014492753623187582
+      },
+      {
+        "experiment": "gcn_aw",
+        "target": "UCI",
+        "status": "OK",
+        "logged_acc": 0.5855072463768116,
+        "reloaded_acc": 0.5855072463768116,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_aw",
+        "target": "UCI",
+        "status": "OK",
+        "logged_acc": 0.5478260869565217,
+        "reloaded_acc": 0.5478260869565217,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_gs",
+        "target": "UCI",
+        "status": "OK",
+        "logged_acc": 0.591304347826087,
+        "reloaded_acc": 0.591304347826087,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_gs",
+        "target": "UCI",
+        "status": "OK",
+        "logged_acc": 0.6057971014492753,
+        "reloaded_acc": 0.6057971014492753,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_nc",
+        "target": "UCI",
+        "status": "OK",
+        "logged_acc": 0.6521739130434783,
+        "reloaded_acc": 0.6521739130434783,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_nc",
+        "target": "UCI",
+        "status": "OK",
+        "logged_acc": 0.5521739130434783,
+        "reloaded_acc": 0.5521739130434783,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_baseline",
+        "target": "WISDM",
+        "status": "OK",
+        "logged_acc": 0.75,
+        "reloaded_acc": 0.75,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_baseline",
+        "target": "WISDM",
+        "status": "OK",
+        "logged_acc": 0.7004608294930875,
+        "reloaded_acc": 0.7004608294930875,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_red",
+        "target": "WISDM",
+        "status": "MISMATCH",
+        "logged_acc": 0.6612903225806451,
+        "reloaded_acc": 0.6589861751152074,
+        "delta": 0.0023041474654377225
+      },
+      {
+        "experiment": "gat_red",
+        "target": "WISDM",
+        "status": "MISMATCH",
+        "logged_acc": 0.7077572964669739,
+        "reloaded_acc": 0.706989247311828,
+        "delta": 0.0007680491551459445
+      },
+      {
+        "experiment": "gcn_aw",
+        "target": "WISDM",
+        "status": "OK",
+        "logged_acc": 0.6432411674347158,
+        "reloaded_acc": 0.6432411674347158,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_aw",
+        "target": "WISDM",
+        "status": "OK",
+        "logged_acc": 0.6394009216589862,
+        "reloaded_acc": 0.6394009216589862,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_gs",
+        "target": "WISDM",
+        "status": "OK",
+        "logged_acc": 0.6159754224270353,
+        "reloaded_acc": 0.6159754224270353,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_gs",
+        "target": "WISDM",
+        "status": "OK",
+        "logged_acc": 0.6831797235023042,
+        "reloaded_acc": 0.6831797235023042,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gcn_nc",
+        "target": "WISDM",
+        "status": "OK",
+        "logged_acc": 0.6432411674347158,
+        "reloaded_acc": 0.6432411674347158,
+        "delta": 0.0
+      },
+      {
+        "experiment": "gat_nc",
+        "target": "WISDM",
+        "status": "OK",
+        "logged_acc": 0.728110599078341,
+        "reloaded_acc": 0.728110599078341,
+        "delta": 0.0
+      }
+    ]
+  },
+  "daghar_baselines": {
+    "check": "daghar_baselines",
+    "daghar_table9": {
+      "ConvNet": {
+        "KuHar": 0.697,
+        "MotionSense": 0.856,
+        "RealWorld-Thigh": 0.75,
+        "RealWorld-Waist": 0.713,
+        "UCI": 0.818,
+        "WISDM": 0.791
+      },
+      "MLP-3L": {
+        "KuHar": 0.779,
+        "MotionSense": 0.854,
+        "RealWorld-Thigh": 0.735,
+        "RealWorld-Waist": 0.672,
+        "UCI": 0.755,
+        "WISDM": 0.752
+      },
+      "Random Forest": {
+        "KuHar": 0.628,
+        "MotionSense": 0.828,
+        "RealWorld-Thigh": 0.67,
+        "RealWorld-Waist": 0.696,
+        "UCI": 0.795,
+        "WISDM": 0.714
+      },
+      "IMU Transformer": {
+        "KuHar": 0.675,
+        "MotionSense": 0.84,
+        "RealWorld-Thigh": 0.677,
+        "RealWorld-Waist": 0.681,
+        "UCI": 0.764,
+        "WISDM": 0.738
+      }
+    },
+    "ours_gcn_mean": 0.6159546629773028,
+    "ours_gat_mean": 0.6039227033033457,
+    "daghar_range": [
+      0.7218333333333332,
+      0.7708333333333334
+    ]
+  }
+}

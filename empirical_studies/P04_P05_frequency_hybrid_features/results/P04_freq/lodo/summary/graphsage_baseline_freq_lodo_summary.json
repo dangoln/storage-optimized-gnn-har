@@ -1,0 +1,35 @@
+{
+  "experiment_name": "graphsage_baseline_freq",
+  "n_targets": 6,
+  "targets": [
+    "KuHar",
+    "MotionSense",
+    "RealWorld-Thigh",
+    "RealWorld-Waist",
+    "UCI",
+    "WISDM"
+  ],
+  "accuracy_mean": 0.707049852713541,
+  "accuracy_std": 0.08640826392742457,
+  "accuracy_per_target": {
+    "KuHar": 0.625,
+    "MotionSense": 0.8568738229755178,
+    "RealWorld-Thigh": 0.7170462387853692,
+    "RealWorld-Waist": 0.6284722222222222,
+    "UCI": 0.6768115942028986,
+    "WISDM": 0.7380952380952381
+  },
+  "f1_macro_mean": 0.6584983459356725,
+  "f1_macro_std": 0.11629437341603178,
+  "f1_per_target": {
+    "KuHar": 0.6127487213171517,
+    "MotionSense": 0.8559566342152212,
+    "RealWorld-Thigh": 0.7100615553378898,
+    "RealWorld-Waist": 0.596106557820914,
+    "UCI": 0.6589949079845945,
+    "WISDM": 0.5171216989382633
+  },
+  "total_time_seconds": 9006.233536243439,
+  "srr": 0.0,
+  "gsp": 14795528
+}

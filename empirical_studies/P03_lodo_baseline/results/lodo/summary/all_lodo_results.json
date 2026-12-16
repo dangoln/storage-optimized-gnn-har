@@ -1,0 +1,337 @@
+{
+  "gcn_baseline": {
+    "experiment_name": "gcn_baseline",
+    "n_targets": 6,
+    "targets": [
+      "KuHar",
+      "MotionSense",
+      "RealWorld-Thigh",
+      "RealWorld-Waist",
+      "UCI",
+      "WISDM"
+    ],
+    "accuracy_mean": 0.6159546629773028,
+    "accuracy_std": 0.093124422679837,
+    "accuracy_per_target": {
+      "KuHar": 0.5,
+      "MotionSense": 0.684557438794727,
+      "RealWorld-Thigh": 0.6432022084195997,
+      "RealWorld-Waist": 0.5570987654320988,
+      "UCI": 0.5608695652173913,
+      "WISDM": 0.75
+    },
+    "f1_macro_mean": 0.5384655295248252,
+    "f1_macro_std": 0.10663903340317572,
+    "f1_per_target": {
+      "KuHar": 0.3632686947755441,
+      "MotionSense": 0.6693702949520951,
+      "RealWorld-Thigh": 0.6252293053164452,
+      "RealWorld-Waist": 0.5479320099700322,
+      "UCI": 0.5068806531101835,
+      "WISDM": 0.5181122190246513
+    },
+    "total_time_seconds": 7497.014371395111,
+    "srr": 0.0,
+    "gsp": 14795528
+  },
+  "gat_baseline": {
+    "experiment_name": "gat_baseline",
+    "n_targets": 6,
+    "targets": [
+      "KuHar",
+      "MotionSense",
+      "RealWorld-Thigh",
+      "RealWorld-Waist",
+      "UCI",
+      "WISDM"
+    ],
+    "accuracy_mean": 0.6039227033033457,
+    "accuracy_std": 0.10149801082411315,
+    "accuracy_per_target": {
+      "KuHar": 0.5,
+      "MotionSense": 0.736346516007533,
+      "RealWorld-Thigh": 0.6131815044858523,
+      "RealWorld-Waist": 0.4880401234567901,
+      "UCI": 0.5855072463768116,
+      "WISDM": 0.7004608294930875
+    },
+    "f1_macro_mean": 0.5370619269623794,
+    "f1_macro_std": 0.1101639929086915,
+    "f1_per_target": {
+      "KuHar": 0.39336379866487947,
+      "MotionSense": 0.7166559073919219,
+      "RealWorld-Thigh": 0.5920989746781474,
+      "RealWorld-Waist": 0.4847581347454346,
+      "UCI": 0.5429119266446739,
+      "WISDM": 0.4925828196492193
+    },
+    "total_time_seconds": 9492.789360761642,
+    "srr": 0.0,
+    "gsp": 14795528
+  },
+  "gcn_nc": {
+    "experiment_name": "gcn_nc",
+    "n_targets": 6,
+    "targets": [
+      "KuHar",
+      "MotionSense",
+      "RealWorld-Thigh",
+      "RealWorld-Waist",
+      "UCI",
+      "WISDM"
+    ],
+    "accuracy_mean": 0.6244573775377811,
+    "accuracy_std": 0.06910486366099187,
+    "accuracy_per_target": {
+      "KuHar": 0.5486111111111112,
+      "MotionSense": 0.7391713747645952,
+      "RealWorld-Thigh": 0.5917874396135265,
+      "RealWorld-Waist": 0.5717592592592593,
+      "UCI": 0.6521739130434783,
+      "WISDM": 0.6432411674347158
+    },
+    "f1_macro_mean": 0.5628897070346398,
+    "f1_macro_std": 0.10360895379563477,
+    "f1_per_target": {
+      "KuHar": 0.45530181904156747,
+      "MotionSense": 0.7317063711551851,
+      "RealWorld-Thigh": 0.5525435839999417,
+      "RealWorld-Waist": 0.5648573466922115,
+      "UCI": 0.6142217668077115,
+      "WISDM": 0.4587073545112222
+    },
+    "total_time_seconds": 8778.285617351532,
+    "srr": 0.5849362726358938,
+    "gsp": 6141087
+  },
+  "gat_nc": {
+    "experiment_name": "gat_nc",
+    "n_targets": 6,
+    "targets": [
+      "KuHar",
+      "MotionSense",
+      "RealWorld-Thigh",
+      "RealWorld-Waist",
+      "UCI",
+      "WISDM"
+    ],
+    "accuracy_mean": 0.5838180153969549,
+    "accuracy_std": 0.09665481671892502,
+    "accuracy_per_target": {
+      "KuHar": 0.4861111111111111,
+      "MotionSense": 0.6760828625235404,
+      "RealWorld-Thigh": 0.5534851621808143,
+      "RealWorld-Waist": 0.5069444444444444,
+      "UCI": 0.5521739130434783,
+      "WISDM": 0.728110599078341
+    },
+    "f1_macro_mean": 0.5114654735322546,
+    "f1_macro_std": 0.09735346574158892,
+    "f1_per_target": {
+      "KuHar": 0.35824280279313037,
+      "MotionSense": 0.665659934804579,
+      "RealWorld-Thigh": 0.5212834033597166,
+      "RealWorld-Waist": 0.5076881372448974,
+      "UCI": 0.5082052116489867,
+      "WISDM": 0.5077133513422174
+    },
+    "total_time_seconds": 9903.471330881119,
+    "srr": 0.5849362726358938,
+    "gsp": 6141087
+  },
+  "gcn_gs": {
+    "experiment_name": "gcn_gs",
+    "n_targets": 6,
+    "targets": [
+      "KuHar",
+      "MotionSense",
+      "RealWorld-Thigh",
+      "RealWorld-Waist",
+      "UCI",
+      "WISDM"
+    ],
+    "accuracy_mean": 0.5913871023240452,
+    "accuracy_std": 0.03426460051740925,
+    "accuracy_per_target": {
+      "KuHar": 0.5555555555555556,
+      "MotionSense": 0.6431261770244822,
+      "RealWorld-Thigh": 0.5555555555555556,
+      "RealWorld-Waist": 0.5868055555555556,
+      "UCI": 0.591304347826087,
+      "WISDM": 0.6159754224270353
+    },
+    "f1_macro_mean": 0.52908045604761,
+    "f1_macro_std": 0.06785533565257439,
+    "f1_per_target": {
+      "KuHar": 0.4835460893789685,
+      "MotionSense": 0.6108457144146975,
+      "RealWorld-Thigh": 0.5051753465269408,
+      "RealWorld-Waist": 0.5907416807566291,
+      "UCI": 0.5518874432837293,
+      "WISDM": 0.4322864619246947
+    },
+    "total_time_seconds": 7775.843801498413,
+    "srr": 0.3014354066985646,
+    "gsp": 10335632
+  },
+  "gat_gs": {
+    "experiment_name": "gat_gs",
+    "n_targets": 6,
+    "targets": [
+      "KuHar",
+      "MotionSense",
+      "RealWorld-Thigh",
+      "RealWorld-Waist",
+      "UCI",
+      "WISDM"
+    ],
+    "accuracy_mean": 0.5997983158238921,
+    "accuracy_std": 0.1085419405740883,
+    "accuracy_per_target": {
+      "KuHar": 0.4930555555555556,
+      "MotionSense": 0.7645951035781544,
+      "RealWorld-Thigh": 0.5614216701173222,
+      "RealWorld-Waist": 0.49074074074074076,
+      "UCI": 0.6057971014492753,
+      "WISDM": 0.6831797235023042
+    },
+    "f1_macro_mean": 0.5323890257958747,
+    "f1_macro_std": 0.12727592689921444,
+    "f1_per_target": {
+      "KuHar": 0.3764309764309764,
+      "MotionSense": 0.7594672475804091,
+      "RealWorld-Thigh": 0.5103028583003765,
+      "RealWorld-Waist": 0.490549119796013,
+      "UCI": 0.5665021991609622,
+      "WISDM": 0.49108175350651057
+    },
+    "total_time_seconds": 11564.538249254227,
+    "srr": 0.3014354066985646,
+    "gsp": 10335632
+  },
+  "gcn_red": {
+    "experiment_name": "gcn_red",
+    "n_targets": 1,
+    "targets": [
+      "WISDM"
+    ],
+    "accuracy_mean": 0.6612903225806451,
+    "accuracy_std": 0.0,
+    "accuracy_per_target": {
+      "WISDM": 0.6612903225806451
+    },
+    "f1_macro_mean": 0.4694279436129382,
+    "f1_macro_std": 0.0,
+    "f1_per_target": {
+      "WISDM": 0.4694279436129382
+    },
+    "total_time_seconds": 1006.3459510803223,
+    "srr": 0.3014354066985646,
+    "gsp": 8187680
+  },
+  "gat_red": {
+    "experiment_name": "gat_red",
+    "n_targets": 6,
+    "targets": [
+      "KuHar",
+      "MotionSense",
+      "RealWorld-Thigh",
+      "RealWorld-Waist",
+      "UCI",
+      "WISDM"
+    ],
+    "accuracy_mean": 0.5782594910987647,
+    "accuracy_std": 0.08432414851491499,
+    "accuracy_per_target": {
+      "KuHar": 0.4861111111111111,
+      "MotionSense": 0.6271186440677966,
+      "RealWorld-Thigh": 0.6093857832988268,
+      "RealWorld-Waist": 0.5246913580246914,
+      "UCI": 0.5144927536231884,
+      "WISDM": 0.7077572964669739
+    },
+    "f1_macro_mean": 0.5099363609721197,
+    "f1_macro_std": 0.08991658469498282,
+    "f1_per_target": {
+      "KuHar": 0.3649590175905965,
+      "MotionSense": 0.6121721060279933,
+      "RealWorld-Thigh": 0.5917235542354333,
+      "RealWorld-Waist": 0.5269901404582161,
+      "UCI": 0.46772974837128656,
+      "WISDM": 0.49604359914919227
+    },
+    "total_time_seconds": 8766.975422859192,
+    "srr": 0.3014354066985646,
+    "gsp": 10335632
+  },
+  "gcn_aw": {
+    "experiment_name": "gcn_aw",
+    "n_targets": 6,
+    "targets": [
+      "KuHar",
+      "MotionSense",
+      "RealWorld-Thigh",
+      "RealWorld-Waist",
+      "UCI",
+      "WISDM"
+    ],
+    "accuracy_mean": 0.5910159228492433,
+    "accuracy_std": 0.05360967152392555,
+    "accuracy_per_target": {
+      "KuHar": 0.5069444444444444,
+      "MotionSense": 0.652542372881356,
+      "RealWorld-Thigh": 0.5942028985507246,
+      "RealWorld-Waist": 0.5636574074074074,
+      "UCI": 0.5855072463768116,
+      "WISDM": 0.6432411674347158
+    },
+    "f1_macro_mean": 0.5269277623253671,
+    "f1_macro_std": 0.09437750251325594,
+    "f1_per_target": {
+      "KuHar": 0.3751435104305358,
+      "MotionSense": 0.6336083734435684,
+      "RealWorld-Thigh": 0.5764112038363973,
+      "RealWorld-Waist": 0.5538319826083548,
+      "UCI": 0.568094905801979,
+      "WISDM": 0.4544765978313672
+    },
+    "total_time_seconds": 6520.333708286285,
+    "srr": 0.37921073178327935,
+    "gsp": 9184905
+  },
+  "gat_aw": {
+    "experiment_name": "gat_aw",
+    "n_targets": 6,
+    "targets": [
+      "KuHar",
+      "MotionSense",
+      "RealWorld-Thigh",
+      "RealWorld-Waist",
+      "UCI",
+      "WISDM"
+    ],
+    "accuracy_mean": 0.5835077585580668,
+    "accuracy_std": 0.07895027833789761,
+    "accuracy_per_target": {
+      "KuHar": 0.4861111111111111,
+      "MotionSense": 0.7099811676082862,
+      "RealWorld-Thigh": 0.564872325741891,
+      "RealWorld-Waist": 0.5528549382716049,
+      "UCI": 0.5478260869565217,
+      "WISDM": 0.6394009216589862
+    },
+    "f1_macro_mean": 0.5110618618824584,
+    "f1_macro_std": 0.12136753094438478,
+    "f1_per_target": {
+      "KuHar": 0.32737060041407867,
+      "MotionSense": 0.7001813290266927,
+      "RealWorld-Thigh": 0.5353864036557557,
+      "RealWorld-Waist": 0.5428611320114531,
+      "UCI": 0.49823763709566926,
+      "WISDM": 0.4623340690911011
+    },
+    "total_time_seconds": 9479.404172420502,
+    "srr": 0.37921073178327935,
+    "gsp": 9184905
+  }
+}

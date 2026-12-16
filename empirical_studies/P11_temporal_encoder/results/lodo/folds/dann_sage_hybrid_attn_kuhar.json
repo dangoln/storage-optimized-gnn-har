@@ -1,0 +1,14 @@
+{
+  "experiment_name": "dann_sage_hybrid_attn",
+  "target_dataset": "KuHar",
+  "accuracy": 0.6458333333333334,
+  "f1_macro": 0.6154946290619915,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 487.95716381073,
+  "gsp": 1061880,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.22014427185058594,
+  "srr": 0.0
+}

@@ -1,0 +1,14 @@
+{
+  "KuHar": {
+    "n_selected": 105,
+    "n_pool": 1392,
+    "coverage": 0.07543103448275862,
+    "precision_diagnostic": 0.9238095238095239,
+    "class_counts": {
+      "2": 41,
+      "3": 9,
+      "4": 14,
+      "5": 41
+    }
+  }
+}

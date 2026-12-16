@@ -1,0 +1,60 @@
+{
+  "experiment_name": "gin_baseline_freq",
+  "target_dataset": "UCI",
+  "accuracy": 0.6898550724637681,
+  "f1_macro": 0.6796479981519019,
+  "per_class_accuracy": [
+    0.7898550724637681,
+    0.4057971014492754,
+    0.463768115942029,
+    0.8623188405797102,
+    0.927536231884058
+  ],
+  "confusion_matrix": [
+    [
+      109,
+      29,
+      0,
+      0,
+      0
+    ],
+    [
+      82,
+      56,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      64,
+      1,
+      73
+    ],
+    [
+      0,
+      0,
+      9,
+      119,
+      10
+    ],
+    [
+      0,
+      0,
+      8,
+      2,
+      128
+    ]
+  ],
+  "training_time_seconds": 1701.6165533065796,
+  "gsp": 14365824,
+  "total_nodes": 2062080,
+  "avg_edges_per_graph": 418.0,
+  "avg_nodes_per_graph": 60.0,
+  "model_size_mb": 0.36971569061279297,
+  "data_size_mb": 785.572265625,
+  "total_deployment_mb": 785.9419813156128,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

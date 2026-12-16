@@ -1,0 +1,40 @@
+{
+  "source": "results/p21_seed_report.json",
+  "comparison": "pearson_topk9_a0.5 (prior-anchored) vs base (fully connected); paired over 6 LODO folds; per-fold 5-seed means",
+  "tests": {
+    "fused": {
+      "n": 6,
+      "W": 0,
+      "W_plus": 21.0,
+      "W_minus": 0,
+      "p_two_sided_exact": 0.03125,
+      "min_attainable_p": 0.03125,
+      "per_fold_delta_pp": {
+        "KuHar": 1.389,
+        "MotionSense": 2.128,
+        "RealWorld-Thigh": 0.083,
+        "RealWorld-Waist": 1.744,
+        "UCI": 0.29,
+        "WISDM": 2.043
+      },
+      "mean_delta_pp": 1.279
+    },
+    "gnn_only": {
+      "n": 6,
+      "W": 0,
+      "W_plus": 21.0,
+      "W_minus": 0,
+      "p_two_sided_exact": 0.03125,
+      "min_attainable_p": 0.03125,
+      "per_fold_delta_pp": {
+        "KuHar": 2.5,
+        "MotionSense": 3.183,
+        "RealWorld-Thigh": 1.153,
+        "RealWorld-Waist": 1.559,
+        "UCI": 4.232,
+        "WISDM": 1.521
+      },
+      "mean_delta_pp": 2.358
+    }
+  }
+}

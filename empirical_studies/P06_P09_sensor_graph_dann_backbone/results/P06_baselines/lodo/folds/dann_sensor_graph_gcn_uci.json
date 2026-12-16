@@ -1,0 +1,15 @@
+{
+  "experiment_name": "dann_sensor_graph_gcn",
+  "target_dataset": "UCI",
+  "accuracy": 0.717391304347826,
+  "f1_macro": 0.6947106296035432,
+  "per_class_accuracy": null,
+  "confusion_matrix": null,
+  "training_time_seconds": 234.38561606407166,
+  "gsp": 1031040,
+  "avg_edges_per_graph": 30.0,
+  "avg_nodes_per_graph": 6.0,
+  "model_size_mb": 0.1864471435546875,
+  "srr": 0.0,
+  "edge_reduction_pct": 0.0
+}

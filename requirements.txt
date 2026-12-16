@@ -1,0 +1,15 @@
+# Verification only — recomputing the reported numbers from the recorded
+# result files needs nothing but numpy. No GPU, no benchmark download.
+numpy>=1.23
+
+# Retraining or re-evaluating any model additionally needs the stack below.
+# torch-geometric is strict about the torch build it was compiled against:
+# install torch first, then install torch-geometric for that exact version.
+# The original runs used Google Colab with a T4 GPU.
+#
+#   torch>=2.0
+#   torch-geometric>=2.4
+#   pandas>=1.5
+#   scikit-learn>=1.2
+#   matplotlib>=3.6
+#   requests>=2.28         # only for scripts/get_daghar.py

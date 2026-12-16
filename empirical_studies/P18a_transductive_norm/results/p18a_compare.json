@@ -1,0 +1,54 @@
+{
+  "phase": "P18a_transductive_norm_vs_DGnorm",
+  "folds": [
+    "KuHar",
+    "MotionSense",
+    "RealWorld-Thigh",
+    "RealWorld-Waist",
+    "UCI",
+    "WISDM"
+  ],
+  "dg_norm": {
+    "best_w": 0.6,
+    "mean_acc": 0.7765712445755922,
+    "per_fold": {
+      "KuHar": 0.7013888888888888,
+      "MotionSense": 0.867231638418079,
+      "RealWorld-Thigh": 0.7432712215320911,
+      "RealWorld-Waist": 0.7862654320987654,
+      "UCI": 0.836231884057971,
+      "WISDM": 0.7250384024577573
+    }
+  },
+  "transductive": {
+    "best_w": 0.5,
+    "mean_acc": 0.7624660328816465,
+    "per_fold": {
+      "KuHar": 0.7083333333333334,
+      "MotionSense": 0.8361581920903954,
+      "RealWorld-Thigh": 0.7456866804692892,
+      "RealWorld-Waist": 0.7345679012345679,
+      "UCI": 0.7927536231884058,
+      "WISDM": 0.7572964669738863
+    }
+  },
+  "delta_pp": {
+    "KuHar": 0.6944444444444531,
+    "MotionSense": -3.1073446327683607,
+    "RealWorld-Thigh": 0.24154589371980784,
+    "RealWorld-Waist": -5.169753086419748,
+    "UCI": -4.347826086956519,
+    "WISDM": 3.2258064516129004
+  },
+  "mean_delta_pp": -1.410521169394574,
+  "gate": {
+    "keep_mean_pp": 1.0,
+    "collapse_pp": -2.0,
+    "worst_fold": "RealWorld-Waist",
+    "worst_delta_pp": -5.169753086419748,
+    "keep": false
+  },
+  "reference": {
+    "P16a_DG_fusion": 0.7632
+  }
+}
